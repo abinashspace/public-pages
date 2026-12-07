@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Puzzle 60 challenge</title>
+<meta property="og:title" content="Puzzle 60 challenge">
+<meta property="og:description" content="A friend solved a 60-piece jigsaw. Tap to play the same puzzle and beat their time.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0C0D10">
+<!--
+  Challenge link page for the Puzzle 60 Android app (copy of the file served from
+  abinashspace/public-pages at /puzzle-60/c/). The challenge is in the URL fragment
+  (#v=1&p=<puzzle id>&t=<ms>&n=<name>), which browsers never send to the server.
+  This page only reads it and hands it to the app, or to Google Play as the install
+  referrer when the app isn't installed. No scripts, fonts or trackers are loaded.
+-->
+<style>
+  :root {
+    --bg: #0C0D10; --surface: #16181F; --hairline: #262A36; --ledge: #07080A;
+    --text: #F4F5F7; --text2: #8A90A2; --accent: #E5A93C; --accent-ledge: #9C6F1F;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+  }
+  main { width: 100%; max-width: 380px; }
+  .wordmark { font-weight: 700; font-size: 15px; letter-spacing: .8px; margin: 0 0 24px; }
+  .wordmark b { color: var(--accent); }
+  .card {
+    background: var(--surface); border: 1px solid var(--hairline); border-radius: 14px;
+    box-shadow: 0 3px 0 var(--ledge); padding: 24px;
+  }
+  .eyebrow { color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .8px; margin: 0 0 8px; text-transform: uppercase; }
+  h1 { font-size: 24px; letter-spacing: -.3px; margin: 0 0 8px; overflow-wrap: anywhere; }
+  .meta { color: var(--text2); font-size: 14px; line-height: 20px; margin: 0 0 4px; }
+  .target {
+    display: inline-block; margin: 12px 0 24px; padding: 4px 10px; border-radius: 8px;
+    border: 1px solid var(--accent); color: var(--accent); font-size: 12px; font-weight: 700;
+    letter-spacing: .8px; font-variant-numeric: tabular-nums;
+  }
+  .btn {
+    display: block; width: 100%; text-align: center; text-decoration: none; font-weight: 700;
+    font-size: 15px; letter-spacing: .8px; text-transform: uppercase; padding: 14px 16px; border-radius: 10px;
+  }
+  .primary { background: var(--accent); color: var(--bg); box-shadow: 0 4px 0 var(--accent-ledge); margin-bottom: 16px; }
+  .primary:active { transform: translateY(4px); box-shadow: none; }
+  .secondary { color: var(--text); border: 1px solid var(--hairline); background: #1E212B; box-shadow: 0 4px 0 var(--ledge); }
+  .note { color: var(--text2); font-size: 12px; line-height: 18px; margin: 16px 0 0; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <p class="wordmark">PUZZLE <b>60</b></p>
+  <div class="card">
+    <p class="eyebrow" id="eyebrow">Friend challenge</p>
+    <h1 id="title">A 60-piece jigsaw</h1>
+    <p class="meta" id="meta">Solve the same puzzle and beat their time.</p>
+    <span class="target" id="target" hidden></span>
+    <a class="btn primary" id="open" href="#" hidden>Open in Puzzle 60</a>
+    <a class="btn secondary" id="play" href="https://play.google.com/store/apps/details?id=com.puzzle60.app">Get Puzzle 60 on Google Play</a>
+    <p class="note" id="note">If you install it from here, the challenge opens the first time you start the app.</p>
+  </div>
+</main>
+<script>
+(function () {
+  "use strict";
+  var PACKAGE = "com.puzzle60.app";
+  // Curated puzzle ids → titles, from app/src/main/assets/starter_puzzles/starter_manifest.json.
+  var TITLES = {
+    "c64013dd-686d-4181-89e3-2357f1480982": "Canal Houses",
+    "ab546770-73da-4d59-bd87-26446d902f7c": "Glass Canopy",
+    "5db342c2-5636-4dfd-aec4-d87344fd2f84": "Red Tram",
+    "71830887-5523-4bb6-8e63-7a5cc9ad585b": "Slot Canyon",
+    "eccd9653-e4de-4ada-9705-4a90fab9db54": "Cathedral Nave",
+    "30824087-58b3-4a98-a384-d3247268e182": "Courtyard Sky",
+    "4608f8c9-30a7-49d6-97ef-525fec34fa5f": "Lisbon Trams",
+    "281be0fb-9fb6-4f98-a8f2-d561362ab74b": "Vineyard",
+    "8b533d7b-060a-404e-b9d6-1e19665c5052": "Bridge Tower",
+    "78c2ad8a-f23a-4e0e-99a9-177595a40385": "Mountain Lake",
+    "1e7dc836-dfdb-4e36-8551-d2c3e2b5eb59": "City Street",
+    "e0c3f0b0-e1ed-4eb8-b826-407c8dfbbfba": "Tulips"
+  };
+  var UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+
+  function $(id) { return document.getElementById(id); }
+
+  var payload = (location.hash || "").replace(/^#/, "");
+  // Only what the app writes: it is placed inside an intent URL, so no '#', ';' or spaces may get through.
+  if (payload.length > 512 || !/^[A-Za-z0-9%=&.*_~-]*$/.test(payload)) payload = "";
+  var fields = {};
+  payload.split("&").forEach(function (part) {
+    if (!part) return;
+    var i = part.indexOf("=");
+    var key = i < 0 ? part : part.slice(0, i);
+    var value = i < 0 ? "" : part.slice(i + 1);
+    try { fields[key] = decodeURIComponent(value.replace(/\+/g, "%20")); } catch (e) { fields[key] = ""; }
+  });
+  var id = (fields.p || "").toLowerCase();
+  var ms = /^[0-9]{1,8}$/.test(fields.t || "") ? parseInt(fields.t, 10) : 0;
+  var valid = fields.v && UUID.test(id) && ms > 0;
+
+  var play = "https://play.google.com/store/apps/details?id=" + PACKAGE;
+  if (valid) play += "&referrer=" + encodeURIComponent(payload);
+  $("play").href = play;
+
+  if (!valid) {
+    $("eyebrow").textContent = "Link incomplete";
+    $("title").textContent = "This challenge link is cut off";
+    $("meta").textContent = "Ask your friend to send it again, or get the app to play the curated puzzles.";
+    $("note").hidden = true;
+    return;
+  }
+
+  // Everything from the link goes in through textContent: a name is never treated as markup.
+  var name = (fields.n || "").replace(/[\u0000-\u001f\u007f‎‏‪-‮⁦-⁩]/g, "").trim().slice(0, 32);
+  var s = Math.floor(ms / 1000);
+  var clock = (s >= 3600 ? Math.floor(s / 3600) + ":" : "") +
+    ("0" + Math.floor(s / 60) % 60).slice(-2) + ":" + ("0" + s % 60).slice(-2);
+  $("eyebrow").textContent = name ? name + " challenges you" : "Friend challenge";
+  $("title").textContent = TITLES[id] || "A curated puzzle";
+  $("meta").textContent = "60 pieces. Solve it faster than " + (name || "your friend") + " did.";
+  $("target").textContent = "TARGET " + clock;
+  $("target").hidden = false;
+
+  if (/Android/i.test(navigator.userAgent)) {
+    var intent = "intent://challenge?" + payload +
+      "#Intent;scheme=puzzle60;package=" + PACKAGE +
+      ";S.browser_fallback_url=" + encodeURIComponent(play) + ";end";
+    $("open").href = intent;
+    $("open").hidden = false;
+    // Straight into the app (or to Play) when the browser allows it; the button is there when it doesn't.
+    setTimeout(function () { location.href = intent; }, 50);
+  } else {
+    $("note").textContent = "Puzzle 60 is an Android app. Open this link on your Android phone to play.";
+  }
+})();
+</script>
+</body>
+</html>
