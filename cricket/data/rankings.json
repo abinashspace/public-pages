@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:35:05.473Z",
+  "generatedAt": "2026-12-16T06:52:05.291Z",
   "data": {
     "men": {
       "batting": {
@@ -243,7 +243,7 @@
             "id": 6250,
             "name": "Mitchell Marsh",
             "rating": 804,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "Australia",
             "points": 804,
             "photo": "data/photos/845760.jpg"
@@ -263,7 +263,7 @@
             "id": 12201,
             "name": "Harry Brook",
             "rating": 783,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "England",
             "points": 783,
             "photo": "data/photos/848570.jpg"
@@ -273,7 +273,7 @@
             "id": 9428,
             "name": "Shreyas Iyer",
             "rating": 777,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "India",
             "points": 777,
             "photo": "data/photos/616518.jpg"
@@ -377,7 +377,7 @@
             "id": 10769,
             "name": "Bernard Scholtz",
             "rating": 597,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "Namibia",
             "points": 597,
             "photo": "data/photos/844994.jpg"
@@ -387,7 +387,7 @@
             "id": 18504,
             "name": "Maheesh Theekshana",
             "rating": 595,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "Sri Lanka",
             "points": 595,
             "photo": "data/photos/847197.jpg"
@@ -531,7 +531,7 @@
             "id": 1742,
             "name": "Adil Rashid",
             "rating": 721,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "England",
             "points": 721,
             "photo": "data/photos/848537.jpg"
@@ -645,7 +645,7 @@
             "id": 3007,
             "name": "Mohammad Nabi",
             "rating": 251,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "Afghanistan",
             "points": 251,
             "photo": "data/photos/845422.jpg"
@@ -655,7 +655,7 @@
             "id": 10738,
             "name": "Rashid Khan",
             "rating": 245,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "Afghanistan",
             "points": 245,
             "photo": "data/photos/845423.jpg"
@@ -665,7 +665,7 @@
             "id": 11081,
             "name": "Mehidy Hasan Miraz",
             "rating": 244,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "Bangladesh",
             "points": 244,
             "photo": "data/photos/616461.jpg"
@@ -879,7 +879,7 @@
             "id": 10420,
             "name": "Sam Curran",
             "rating": 249,
-            "trend": "Up",
+            "trend": "Flat",
             "country": "England",
             "points": 249,
             "photo": "data/photos/848527.jpg"
@@ -889,7 +889,7 @@
             "id": 12258,
             "name": "Will Jacks",
             "rating": 239,
-            "trend": "Down",
+            "trend": "Flat",
             "country": "England",
             "points": 239,
             "photo": "data/photos/848529.jpg"
@@ -1920,24 +1920,14 @@
             "rank": 7,
             "id": 259,
             "name": "Pakistan Women",
-            "rating": 73,
+            "rating": 75,
             "trend": "Flat",
-            "matches": 26,
-            "points": 1902,
+            "matches": 27,
+            "points": 2024,
             "logo": "data/logos/776311.png"
           },
           {
             "rank": 8,
-            "id": 257,
-            "name": "West Indies Women",
-            "rating": 72,
-            "trend": "Flat",
-            "matches": 29,
-            "points": 2085,
-            "logo": "data/logos/776194.png"
-          },
-          {
-            "rank": 9,
             "id": 329,
             "name": "Bangladesh Women",
             "rating": 72,
@@ -1945,6 +1935,16 @@
             "matches": 24,
             "points": 1725,
             "logo": "data/logos/776213.png"
+          },
+          {
+            "rank": 9,
+            "id": 257,
+            "name": "West Indies Women",
+            "rating": 70,
+            "trend": "Flat",
+            "matches": 30,
+            "points": 2108,
+            "logo": "data/logos/776194.png"
           },
           {
             "rank": 10,
