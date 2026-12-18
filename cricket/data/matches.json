@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:59:45.579Z",
+  "generatedAt": "2026-12-18T00:17:21.491Z",
   "matches": [
     {
       "id": 171367,
@@ -10,9 +10,9 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": 313,
-      "state": "Stumps",
-      "stateTitle": "Stumps",
-      "status": "Day 3: Stumps - Central Districts need 29 runs",
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Day 4: 1st Session - Central Districts need 19 runs",
       "startTime": 1797283800000,
       "endTime": 1797568200000,
       "venue": {
@@ -57,9 +57,9 @@
           },
           {
             "id": 4,
-            "runs": 253,
+            "runs": 263,
             "wickets": 7,
-            "overs": 95.6
+            "overs": 97.6
           }
         ]
       },
@@ -2394,9 +2394,9 @@
       "matchType": "Women",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 17, 18:00 GMT",
+      "state": "Toss",
+      "stateTitle": "Toss",
+      "status": "Pakistan Women opt to bowl",
       "startTime": 1797530400000,
       "endTime": 1797559200000,
       "venue": {
@@ -2622,10 +2622,10 @@
       "format": "ODI",
       "matchType": "Women",
       "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 17, 22:00 GMT",
+      "battingTeamId": 329,
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Bangladesh Women opt to bat",
       "startTime": 1797544800000,
       "endTime": 1797573600000,
       "venue": {
@@ -2633,21 +2633,28 @@
         "city": "Wellington"
       },
       "team1": {
-        "id": 98,
-        "name": "New Zealand Women",
-        "short": "NZW",
-        "imageId": 776338,
-        "logo": "data/logos/776338.png"
-      },
-      "team2": {
         "id": 329,
         "name": "Bangladesh Women",
         "short": "BANW",
         "imageId": 776213,
         "logo": "data/logos/776213.png"
       },
+      "team2": {
+        "id": 98,
+        "name": "New Zealand Women",
+        "short": "NZW",
+        "imageId": 776338,
+        "logo": "data/logos/776338.png"
+      },
       "scores": {
-        "team1": [],
+        "team1": [
+          {
+            "id": 1,
+            "runs": 28,
+            "wickets": 2,
+            "overs": 6.6
+          }
+        ],
         "team2": []
       },
       "squads": {
