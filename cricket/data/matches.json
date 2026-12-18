@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:06:16.135Z",
+  "generatedAt": "2026-12-18T21:15:23.320Z",
   "matches": [
     {
       "id": 151228,
@@ -2488,457 +2488,6 @@
       }
     },
     {
-      "id": 175473,
-      "series": "ILT20 026",
-      "seriesId": 12037,
-      "matchDesc": "Qualifier 2",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": 1298,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
-      "status": "Dubai Capitals need 109 runs in 74 balls",
-      "startTime": 1797604200000,
-      "endTime": 1797616800000,
-      "venue": {
-        "ground": "Sharjah Cricket Stadium",
-        "city": "Sharjah"
-      },
-      "team1": {
-        "id": 1319,
-        "name": "Gulf Giants",
-        "short": "GG",
-        "imageId": 825009,
-        "logo": "data/logos/825009.png"
-      },
-      "team2": {
-        "id": 1298,
-        "name": "Dubai Capitals",
-        "short": "DCP",
-        "imageId": 831136,
-        "logo": "data/logos/831136.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 164,
-            "wickets": 10,
-            "overs": 19.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 56,
-            "wickets": 3,
-            "overs": 7.4
-          }
-        ]
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 55109,
-            "name": "Sagar Kalyan",
-            "tag": "WK",
-            "role": "Batter"
-          },
-          {
-            "id": 10209,
-            "name": "Heinrich Klaasen",
-            "tag": "C",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 12173,
-            "name": "Ibrahim Zadran",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 10045,
-            "name": "Liam Livingstone",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 6349,
-            "name": "David Miller",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 11315,
-            "name": "Shubham Ranjane",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 13214,
-            "name": "Azmatullah Omarzai",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1463289,
-            "name": "Haider Razzaq",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 53167,
-            "name": "Wahidullah Zadran",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 10173,
-            "name": "Tabraiz Shamsi",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 11220,
-            "name": "Alzarri Joseph",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1482890,
-            "name": "Muhammad Aftab Alam",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 13213,
-            "name": "Rahmanullah Gurbaz",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 15778,
-            "name": "Imran Mir",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 18143,
-            "name": "Curtis Campher",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 8435,
-            "name": "Akeal Hosein",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 13316,
-            "name": "Blessing Muzarabani",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1452386,
-            "name": "Imtiaz Khan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 8589,
-            "name": "David Wiese",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 13352,
-            "name": "Alick Athanaze",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 14740,
-            "name": "Awais Ahmed",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 15444,
-            "name": "Meet Bhavsar",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 15817,
-            "name": "Jayden Seales",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 23191,
-            "name": "Dhruv Parashar",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 35297,
-            "name": "Matiullah Khan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 50458,
-            "name": "Shamar Joseph",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1479397,
-            "name": "Sandaruwan Chinthaka",
-            "tag": null,
-            "role": "WK-Batter"
-          }
-        ],
-        "team2": [
-          {
-            "id": 7825,
-            "name": "Faf du Plessis",
-            "tag": "C",
-            "role": "Batter"
-          },
-          {
-            "id": 10921,
-            "name": "Tom Moores",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 10479,
-            "name": "Philip Salt",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 19767,
-            "name": "Rehan Ahmed",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 11445,
-            "name": "Rovman Powell",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 11189,
-            "name": "Hassan Khan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 11077,
-            "name": "Karim Janat",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 15452,
-            "name": "Noor Ahmad",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1448301,
-            "name": "Muhammad Arfan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 51658,
-            "name": "Muhammad Zuhaib",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 9863,
-            "name": "Mustafizur Rahman",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 9821,
-            "name": "Luke Wood",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 10449,
-            "name": "Mark Adair",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 52638,
-            "name": "Haider Ali",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1482803,
-            "name": "Siyam Khan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 14204,
-            "name": "Sediqullah Atal",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 12069,
-            "name": "Darwish Rasooli",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 10033,
-            "name": "Tom Kohler-Cadmore",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 7860,
-            "name": "Tymal Mills",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 7990,
-            "name": "Sam Billings",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 8393,
-            "name": "Dushmantha Chameera",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 8422,
-            "name": "Dasun Shanaka",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 8989,
-            "name": "Marcus Stoinis",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 10448,
-            "name": "Max Holden",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 12777,
-            "name": "Matthew Potts",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 23016,
-            "name": "Aayan Afzal Khan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 34639,
-            "name": "Usman Najeeb",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1433300,
-            "name": "Masood Gurbaz",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 1451912,
-            "name": "Anudeep Chenthamara",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1480190,
-            "name": "Awais Ali Shah",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          }
-        ]
-      }
-    },
-    {
-      "id": 179161,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "93rd Match, Group D",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 3923,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
-      "status": "Punjab Golden Fighters need 26 runs in 16 balls",
-      "startTime": 1797607800000,
-      "endTime": 1797620400000,
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
-      },
-      "team1": {
-        "id": 3920,
-        "name": "MP Malwa Royals",
-        "short": "MPMR",
-        "imageId": 1133105,
-        "logo": "data/logos/1133105.png"
-      },
-      "team2": {
-        "id": 3923,
-        "name": "Punjab Golden Fighters",
-        "short": "PGF",
-        "imageId": 1133107,
-        "logo": "data/logos/1133107.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 65,
-            "wickets": 6,
-            "overs": 8.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 40,
-            "wickets": 7,
-            "overs": 6.2
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
       "id": 185799,
       "series": "Thailand T20I Tri-Series, 2026",
       "seriesId": 13778,
@@ -4365,6 +3914,544 @@
           }
         ]
       }
+    },
+    {
+      "id": 165831,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group C",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 19, 03:30 GMT",
+      "startTime": 1797651000000,
+      "endTime": 1797679800000,
+      "venue": {
+        "ground": "Gokulbhai Somabhai Patel Stadium",
+        "city": "Nadiad"
+      },
+      "team1": {
+        "id": 81,
+        "name": "Delhi",
+        "short": "DEL",
+        "imageId": 172175,
+        "logo": "data/logos/172175.jpg"
+      },
+      "team2": {
+        "id": 171,
+        "name": "Rajasthan",
+        "short": "RAJ",
+        "imageId": 172239,
+        "logo": "data/logos/172239.jpg"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 10744,
+            "name": "Rishabh Pant",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 14689,
+            "name": "Priyansh Arya",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 22556,
+            "name": "Yash Dhull",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13907,
+            "name": "Ayush Badoni",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 10223,
+            "name": "Himmat Singh",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1429684,
+            "name": "Tejasvi Dahiya",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 12624,
+            "name": "Harsh Tyagi",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 9715,
+            "name": "Navdeep Saini",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53510,
+            "name": "Money Grewal",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1448289,
+            "name": "Digvesh Singh Rathi",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 54735,
+            "name": "Prince Yadav",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 24256,
+            "name": "Dev Lakra",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 55685,
+            "name": "Sumit Mathur",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1449529,
+            "name": "Ayush Doseja",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1458979,
+            "name": "Aaryavir Sehwag",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1459452,
+            "name": "Anmol Sharma",
+            "tag": null,
+            "role": "Batting Allrounder"
+          }
+        ],
+        "team2": [
+          {
+            "id": 49557,
+            "name": "Kartik Sharma",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 14596,
+            "name": "Manav Suthar",
+            "tag": "C",
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 49499,
+            "name": "Sachin Yadav",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 12813,
+            "name": "Abhijeet Tomar",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 49156,
+            "name": "Anshul Garhwal",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 37152,
+            "name": "Karan Lamba",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 39219,
+            "name": "Mukul Choudhary",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 10648,
+            "name": "Kukna Ajay Singh",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 7836,
+            "name": "Deepak Chahar",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10952,
+            "name": "Khaleel Ahmed",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 12822,
+            "name": "Arafat Khan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 24246,
+            "name": "Sahil Dhiwan",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 49121,
+            "name": "Ajayraj Singh",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 49389,
+            "name": "Raj Sharma",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1468677,
+            "name": "Mohit Changra",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ]
+      }
+    },
+    {
+      "id": 165721,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group A",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Dec 19, 03:30 GMT",
+      "startTime": 1797651000000,
+      "endTime": 1797679800000,
+      "venue": {
+        "ground": "Western Railway Ground",
+        "city": "Rajkot"
+      },
+      "team1": {
+        "id": 92,
+        "name": "Tamil Nadu",
+        "short": "TN",
+        "imageId": 172184,
+        "logo": "data/logos/172184.jpg"
+      },
+      "team2": {
+        "id": 167,
+        "name": "Madhya Pradesh",
+        "short": "MP",
+        "imageId": 172236,
+        "logo": "data/logos/172236.jpg"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 13866,
+            "name": "Sai Sudharsan",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 11675,
+            "name": "Narayan Jagadeesan",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 46559,
+            "name": "Balasubramaniam Sachin",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1427488,
+            "name": "Andre Siddarth C",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 12929,
+            "name": "Pradosh Ranjan Paul",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 46247,
+            "name": "Mohamed Ali",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 11641,
+            "name": "Sonu Yadav",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 11595,
+            "name": "Ravisrinivasan Sai Kishore",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1453151,
+            "name": "Deepesh Devendran",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 12926,
+            "name": "Varun Chakaravarthy",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 19807,
+            "name": "Gurjapneet Singh",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 11582,
+            "name": "S Ajith Ram",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 12636,
+            "name": "Jhathavedh Subramanyan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 27319,
+            "name": "Ajitesh Guruswamy",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 27380,
+            "name": "Sunny Sandhu",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1457020,
+            "name": "RS Ambrish",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          }
+        ],
+        "team2": [
+          {
+            "id": 1473464,
+            "name": "Saksham Purohit",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 13262,
+            "name": "Shubham Sharma",
+            "tag": "C",
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 27422,
+            "name": "Harsh Prakas Gawli",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15963,
+            "name": "Himanshu Mantri",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1456127,
+            "name": "Atharv Mahajan",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1455907,
+            "name": "Shivang Kumar",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 10285,
+            "name": "Saransh Jain",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 18637,
+            "name": "Arshad Khan",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 14190,
+            "name": "Kumar Kartikeya",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9781,
+            "name": "Avesh Khan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8936,
+            "name": "Ravi Kiran",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10948,
+            "name": "Rahul Batham",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 14192,
+            "name": "Yash Dubey",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 14671,
+            "name": "Rishabh Chouhan",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 22486,
+            "name": "Aman Bhadoriya",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 32847,
+            "name": "Chanchal Rathore",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 51424,
+            "name": "Sagar Solanki",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1455876,
+            "name": "Himanshu Shinde",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1455885,
+            "name": "Shubham Kushwah",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1455933,
+            "name": "Roshan Kewat",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1456215,
+            "name": "Ritik Tada",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1473868,
+            "name": "Akshay Sharma",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ]
+      }
+    },
+    {
+      "id": 165731,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group A",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 19, 03:30 GMT",
+      "startTime": 1797651000000,
+      "endTime": 1797679800000,
+      "venue": {
+        "ground": "Niranjan Shah Stadium C",
+        "city": "Rajkot"
+      },
+      "team1": {
+        "id": 246,
+        "name": "Railways",
+        "short": "RLYS",
+        "imageId": 172299,
+        "logo": "data/logos/172299.jpg"
+      },
+      "team2": {
+        "id": 170,
+        "name": "Baroda",
+        "short": "BRD",
+        "imageId": 172238,
+        "logo": "data/logos/172238.jpg"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
     },
     {
       "id": 165741,
@@ -6554,544 +6641,6 @@
       }
     },
     {
-      "id": 165831,
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "seriesId": 12442,
-      "matchDesc": "Group C",
-      "format": "ODI",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 19, 03:30 GMT",
-      "startTime": 1797651000000,
-      "endTime": 1797679800000,
-      "venue": {
-        "ground": "Gokulbhai Somabhai Patel Stadium",
-        "city": "Nadiad"
-      },
-      "team1": {
-        "id": 81,
-        "name": "Delhi",
-        "short": "DEL",
-        "imageId": 172175,
-        "logo": "data/logos/172175.jpg"
-      },
-      "team2": {
-        "id": 171,
-        "name": "Rajasthan",
-        "short": "RAJ",
-        "imageId": 172239,
-        "logo": "data/logos/172239.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 10744,
-            "name": "Rishabh Pant",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 14689,
-            "name": "Priyansh Arya",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 22556,
-            "name": "Yash Dhull",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13907,
-            "name": "Ayush Badoni",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 10223,
-            "name": "Himmat Singh",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1429684,
-            "name": "Tejasvi Dahiya",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 12624,
-            "name": "Harsh Tyagi",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 9715,
-            "name": "Navdeep Saini",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 53510,
-            "name": "Money Grewal",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1448289,
-            "name": "Digvesh Singh Rathi",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 54735,
-            "name": "Prince Yadav",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 24256,
-            "name": "Dev Lakra",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 55685,
-            "name": "Sumit Mathur",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1449529,
-            "name": "Ayush Doseja",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1458979,
-            "name": "Aaryavir Sehwag",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1459452,
-            "name": "Anmol Sharma",
-            "tag": null,
-            "role": "Batting Allrounder"
-          }
-        ],
-        "team2": [
-          {
-            "id": 49557,
-            "name": "Kartik Sharma",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 14596,
-            "name": "Manav Suthar",
-            "tag": "C",
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 49499,
-            "name": "Sachin Yadav",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 12813,
-            "name": "Abhijeet Tomar",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 49156,
-            "name": "Anshul Garhwal",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 37152,
-            "name": "Karan Lamba",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 39219,
-            "name": "Mukul Choudhary",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 10648,
-            "name": "Kukna Ajay Singh",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 7836,
-            "name": "Deepak Chahar",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 10952,
-            "name": "Khaleel Ahmed",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12822,
-            "name": "Arafat Khan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 24246,
-            "name": "Sahil Dhiwan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 49121,
-            "name": "Ajayraj Singh",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 49389,
-            "name": "Raj Sharma",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1468677,
-            "name": "Mohit Changra",
-            "tag": null,
-            "role": "Bowler"
-          }
-        ]
-      }
-    },
-    {
-      "id": 165721,
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "seriesId": 12442,
-      "matchDesc": "Group A",
-      "format": "ODI",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 19, 03:30 GMT",
-      "startTime": 1797651000000,
-      "endTime": 1797679800000,
-      "venue": {
-        "ground": "Western Railway Ground",
-        "city": "Rajkot"
-      },
-      "team1": {
-        "id": 92,
-        "name": "Tamil Nadu",
-        "short": "TN",
-        "imageId": 172184,
-        "logo": "data/logos/172184.jpg"
-      },
-      "team2": {
-        "id": 167,
-        "name": "Madhya Pradesh",
-        "short": "MP",
-        "imageId": 172236,
-        "logo": "data/logos/172236.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 13866,
-            "name": "Sai Sudharsan",
-            "tag": "C",
-            "role": "Batter"
-          },
-          {
-            "id": 11675,
-            "name": "Narayan Jagadeesan",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 46559,
-            "name": "Balasubramaniam Sachin",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1427488,
-            "name": "Andre Siddarth C",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 12929,
-            "name": "Pradosh Ranjan Paul",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 46247,
-            "name": "Mohamed Ali",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 11641,
-            "name": "Sonu Yadav",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 11595,
-            "name": "Ravisrinivasan Sai Kishore",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1453151,
-            "name": "Deepesh Devendran",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12926,
-            "name": "Varun Chakaravarthy",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 19807,
-            "name": "Gurjapneet Singh",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 11582,
-            "name": "S Ajith Ram",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12636,
-            "name": "Jhathavedh Subramanyan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 27319,
-            "name": "Ajitesh Guruswamy",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 27380,
-            "name": "Sunny Sandhu",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1457020,
-            "name": "RS Ambrish",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          }
-        ],
-        "team2": [
-          {
-            "id": 1473464,
-            "name": "Saksham Purohit",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 13262,
-            "name": "Shubham Sharma",
-            "tag": "C",
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 27422,
-            "name": "Harsh Prakas Gawli",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 15963,
-            "name": "Himanshu Mantri",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 1456127,
-            "name": "Atharv Mahajan",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1455907,
-            "name": "Shivang Kumar",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 10285,
-            "name": "Saransh Jain",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 18637,
-            "name": "Arshad Khan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 14190,
-            "name": "Kumar Kartikeya",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 9781,
-            "name": "Avesh Khan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 8936,
-            "name": "Ravi Kiran",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 10948,
-            "name": "Rahul Batham",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 14192,
-            "name": "Yash Dubey",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 14671,
-            "name": "Rishabh Chouhan",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 22486,
-            "name": "Aman Bhadoriya",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 32847,
-            "name": "Chanchal Rathore",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 51424,
-            "name": "Sagar Solanki",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1455876,
-            "name": "Himanshu Shinde",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1455885,
-            "name": "Shubham Kushwah",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1455933,
-            "name": "Roshan Kewat",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1456215,
-            "name": "Ritik Tada",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1473868,
-            "name": "Akshay Sharma",
-            "tag": null,
-            "role": "Bowler"
-          }
-        ]
-      }
-    },
-    {
-      "id": 165731,
-      "series": "Vijay Hazare Trophy Elite 2026-27",
-      "seriesId": 12442,
-      "matchDesc": "Group A",
-      "format": "ODI",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Dec 19, 03:30 GMT",
-      "startTime": 1797651000000,
-      "endTime": 1797679800000,
-      "venue": {
-        "ground": "Niranjan Shah Stadium C",
-        "city": "Rajkot"
-      },
-      "team1": {
-        "id": 246,
-        "name": "Railways",
-        "short": "RLYS",
-        "imageId": 172299,
-        "logo": "data/logos/172299.jpg"
-      },
-      "team2": {
-        "id": 170,
-        "name": "Baroda",
-        "short": "BRD",
-        "imageId": 172238,
-        "logo": "data/logos/172238.jpg"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
-    },
-    {
       "id": 163247,
       "series": "Vijay Hazare Trophy Plate 2026",
       "seriesId": 12444,
@@ -7127,7 +6676,204 @@
         "team1": [],
         "team2": []
       },
-      "squads": null
+      "squads": {
+        "team1": [
+          {
+            "id": 8763,
+            "name": "Hokaito Zhimomi",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 9666,
+            "name": "Chetan Bist",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 18672,
+            "name": "Joshua Ozukum",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14118,
+            "name": "Sedezhalie Rupero",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1486290,
+            "name": "Mughavi Sumi",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9700,
+            "name": "Rongsen Jonathan",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 18873,
+            "name": "Hem Chetri",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14114,
+            "name": "Imliwati Lemtur",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 15493,
+            "name": "Nagaho Chishi",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 19193,
+            "name": "Akavi Yeptho",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1463650,
+            "name": "Saurav Kumar",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1463949,
+            "name": "Odilemba Kichu",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1465728,
+            "name": "Nchumbemo Humtsoe",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1480081,
+            "name": "Anil Gupta",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1481019,
+            "name": "Neizekho Rupreo",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1486105,
+            "name": "Zipa Pohena",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1486106,
+            "name": "Kelhousilie Zaputou",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ],
+        "team2": [
+          {
+            "id": 14094,
+            "name": "Lee Yong Lepcha",
+            "tag": "C",
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 14101,
+            "name": "Ashish Thapa",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 14093,
+            "name": "Nilesh Lamichaney",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1463341,
+            "name": "Amit Rajera",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1432283,
+            "name": "Parth Palawat",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 11036,
+            "name": "Gurinder Singh",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 8923,
+            "name": "Satyajeet Bachhav",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10365,
+            "name": "Kranthi Kumar",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14100,
+            "name": "Palzor Tamang",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 24336,
+            "name": "Ankur Malik",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 36179,
+            "name": "Arun Chettri",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 51315,
+            "name": "Pranesh Chettri",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1447497,
+            "name": "Robin Limboo",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1467772,
+            "name": "Abishek Kumar",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1486285,
+            "name": "Kshiteez Sharma",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          }
+        ]
+      }
     },
     {
       "id": 163253,
@@ -7165,7 +6911,186 @@
         "team1": [],
         "team2": []
       },
-      "squads": null
+      "squads": {
+        "team1": [
+          {
+            "id": 36116,
+            "name": "Jehu Anderson",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 21708,
+            "name": "Joseph Lalthankhuma",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 10844,
+            "name": "Manender Narender Singh",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1463971,
+            "name": "Sahil Reza",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1465566,
+            "name": "Johan Lalbiakkima",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15661,
+            "name": "Chinmay Sutar",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13537,
+            "name": "Kuldip Yadav",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14352,
+            "name": "Lalhruaizela",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 19432,
+            "name": "Vikash Kumar",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 21691,
+            "name": "Remruatdika Ralte",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 21766,
+            "name": "B Lalnunfela",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1447557,
+            "name": "Khiangte Vanrotlinga",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1458760,
+            "name": "Sahil Sharma",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1482813,
+            "name": "Lalthianawma",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1485455,
+            "name": "Omoma",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ],
+        "team2": [
+          {
+            "id": 1467643,
+            "name": "Ngariyan-bam Jameson Singh",
+            "tag": "WK",
+            "role": "Batter"
+          },
+          {
+            "id": 14136,
+            "name": "Bishworjit Konthoujam",
+            "tag": "C",
+            "role": "Bowler"
+          },
+          {
+            "id": 15507,
+            "name": "Karnajit Yumnam",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15496,
+            "name": "Al Bashid Muhammed",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14140,
+            "name": "Kangabam Priyojit Singh",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15499,
+            "name": "Langlonyamba Keishangbam",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 34450,
+            "name": "Jotin Pheiroijam",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14143,
+            "name": "Rex Rajkumar Singh",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14147,
+            "name": "Sultan Karim",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14662,
+            "name": "Ajay Lamabam Singh",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15501,
+            "name": "Ronald Longjam",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 18832,
+            "name": "L Kishan Singha",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 32660,
+            "name": "Chingakham Bidash",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1468586,
+            "name": "Yumnam Chingkhei Nganba",
+            "tag": null,
+            "role": "Batter"
+          }
+        ]
+      }
     },
     {
       "id": 163261,
@@ -7203,7 +7128,204 @@
         "team1": [],
         "team2": []
       },
-      "squads": null
+      "squads": {
+        "team1": [
+          {
+            "id": 10519,
+            "name": "Srinivas Sharath",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 14124,
+            "name": "Raj Biswa",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1449201,
+            "name": "Nishanta Chakraborty",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 8702,
+            "name": "Jiwanjot Singh",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1481897,
+            "name": "Josiah Momin",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 14133,
+            "name": "Amiangshu Sen",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14410,
+            "name": "Swarajeet Das",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 15485,
+            "name": "Akash Choudhary",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10885,
+            "name": "Akshay Karnewar",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 14131,
+            "name": "Chengkam Sangma",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 21641,
+            "name": "Riboklang Hynniewta",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 22366,
+            "name": "Bamanbha Shangpliang",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 51343,
+            "name": "Arien Sangma",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1433345,
+            "name": "Roshan Warbah",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1465608,
+            "name": "Sengsrang Sangma",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1465616,
+            "name": "Agreas Cham Cham Sangma",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1481910,
+            "name": "Manish Sharma",
+            "tag": null,
+            "role": "Batter"
+          }
+        ],
+        "team2": [
+          {
+            "id": 14333,
+            "name": "Neelam Obi",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 14085,
+            "name": "Kamsha Yangfo",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1486291,
+            "name": "Takam Jacob",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 54731,
+            "name": "Salil Malhotra",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1465918,
+            "name": "Amarjeet Sharma",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1486304,
+            "name": "Techi Tado",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 14074,
+            "name": "Techi Neri",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 36776,
+            "name": "Chandan Kumar Singh",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 51245,
+            "name": "Licha Jhon",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 52376,
+            "name": "Likha Sonia",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1431739,
+            "name": "Mibom Mosu",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1449746,
+            "name": "Shuhel Ansari",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1463339,
+            "name": "Darge Bagra",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 14081,
+            "name": "Myendung Singpho",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14073,
+            "name": "Techi Doria",
+            "tag": null,
+            "role": "Batter"
+          }
+        ]
+      }
     },
     {
       "id": 155717,
@@ -7241,7 +7363,192 @@
         "team1": [],
         "team2": []
       },
-      "squads": null
+      "squads": {
+        "team1": [
+          {
+            "id": 14486,
+            "name": "Minnu Mani",
+            "tag": "C",
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 40584,
+            "name": "Uma Chetry",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 13638,
+            "name": "Priya Punia",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 22246,
+            "name": "Shubha Satheesh",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1465242,
+            "name": "Purvaja Verlekar",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14489,
+            "name": "Tejal Hasabnis",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 53069,
+            "name": "Tanisha Singh",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 13960,
+            "name": "Saima Thakor",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 35101,
+            "name": "Shreyanka Patil",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1465145,
+            "name": "Happy Kumari",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 36655,
+            "name": "Shabnam Md Shakil",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1478731,
+            "name": "Akshita Bhagat",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1465445,
+            "name": "Henrietta Pereira",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 52960,
+            "name": "Amisha Bahukhandi",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 22296,
+            "name": "Shipra Giri",
+            "tag": null,
+            "role": "WK-Batter"
+          }
+        ],
+        "team2": [
+          {
+            "id": 12995,
+            "name": "Eleanor Threlkeld",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 19931,
+            "name": "Grace Scrivens",
+            "tag": "C",
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 11898,
+            "name": "Emma Lamb",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 13894,
+            "name": "Mady Villiers",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 13918,
+            "name": "Bess Heath",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 13049,
+            "name": "Katie George",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 20057,
+            "name": "Hannah Baker",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 29508,
+            "name": "Grace Ballinger",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1428744,
+            "name": "Tilly Corteen-Coleman",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15332,
+            "name": "Issy Wong",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 24939,
+            "name": "Grace Potts",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 19711,
+            "name": "Lauren Filer",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 24944,
+            "name": "Kira Chathli",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 38687,
+            "name": "Charis Pavely",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1428674,
+            "name": "Jodi Grewcock",
+            "tag": null,
+            "role": "Batting Allrounder"
+          }
+        ]
+      }
     },
     {
       "id": 185800,
@@ -7279,7 +7586,192 @@
         "team1": [],
         "team2": []
       },
-      "squads": null
+      "squads": {
+        "team1": [
+          {
+            "id": 17890,
+            "name": "Phiriyapong Suanchuai",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 55319,
+            "name": "Austin Lazarus",
+            "tag": "C",
+            "role": "Bowler"
+          },
+          {
+            "id": 47570,
+            "name": "Akshaykumar Yadav",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 27949,
+            "name": "Yodsak Saranonnakkun",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 27961,
+            "name": "Chaloemwong Chatphaisan",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 43143,
+            "name": "Satarut Rungrueang",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 28012,
+            "name": "Phanuphong Thongsa",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1475046,
+            "name": "Aruesanan Wichakam",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15169,
+            "name": "Chanchai Pengkumta",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 17910,
+            "name": "Nopphon Senamontree",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 27968,
+            "name": "Thanadon Buri",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 55326,
+            "name": "Mukesh Thakur",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 27989,
+            "name": "Sarawut Maliwan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 55659,
+            "name": "Wiraphan Ngowhuad",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1475210,
+            "name": "Pattarapol Jirapatananukul",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 2237,
+            "name": "Jandre Coetzee",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ],
+        "team2": [
+          {
+            "id": 14013,
+            "name": "Manpreet Singh",
+            "tag": "C",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1480581,
+            "name": "Kabir Zandani",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1486107,
+            "name": "Arush Kappala",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1480591,
+            "name": "Aahan Vuthandam",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1433310,
+            "name": "Riaan Naik",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1451143,
+            "name": "Ishaan Sawney",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 43248,
+            "name": "Raoul Sharma",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 51623,
+            "name": "Aryaveer Chaudhary",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1458386,
+            "name": "Kannusami Sathish",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1473160,
+            "name": "Kapish Venkatraman",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1486108,
+            "name": "Vedansh Gupta",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1451179,
+            "name": "Girin Gune",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 43615,
+            "name": "Venkatesan Thiyanesh",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1478427,
+            "name": "Harman Singh",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ]
+      }
     },
     {
       "id": 185745,
@@ -7355,7 +7847,180 @@
         "team1": [],
         "team2": []
       },
-      "squads": null
+      "squads": {
+        "team1": [
+          {
+            "id": 1739,
+            "name": "David Warner",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 7990,
+            "name": "Sam Billings",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 52495,
+            "name": "Sam Konstas",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 8489,
+            "name": "Cameron Bancroft",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 14495,
+            "name": "Matthew Gilkes",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 6261,
+            "name": "Nic Maddinson",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 10162,
+            "name": "Chris Green",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 13162,
+            "name": "Daniel Sams",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 8117,
+            "name": "Trent Boult",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10692,
+            "name": "Lockie Ferguson",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15137,
+            "name": "Tanveer Sangha",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 54210,
+            "name": "Hugo Burdon",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 9568,
+            "name": "Tom Andrews",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9813,
+            "name": "James Bazley",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          }
+        ],
+        "team2": [
+          {
+            "id": 13172,
+            "name": "Josh Philippe",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 13348,
+            "name": "Jack Edwards",
+            "tag": "C",
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 15144,
+            "name": "Oliver Davies",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 9443,
+            "name": "Tim Seifert",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 23446,
+            "name": "Lachlan Shaw",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 9739,
+            "name": "Ben Dwarshuis",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8645,
+            "name": "Jordan Silk",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 53076,
+            "name": "Joel Davies",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15783,
+            "name": "Hayden Kerr",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 8136,
+            "name": "Sean Abbott",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 44728,
+            "name": "Jafer Chohan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1464717,
+            "name": "Jake Scott",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 55587,
+            "name": "Bryce Jackson",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 24541,
+            "name": "Fergus O Neill",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          }
+        ]
+      }
     },
     {
       "id": 151635,
@@ -7393,7 +8058,192 @@
         "team1": [],
         "team2": []
       },
-      "squads": null
+      "squads": {
+        "team1": [
+          {
+            "id": 11808,
+            "name": "Shubman Gill",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 8733,
+            "name": "KL Rahul",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 576,
+            "name": "Rohit Sharma",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1413,
+            "name": "Virat Kohli",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 10276,
+            "name": "Ishan Kishan",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 10945,
+            "name": "Washington Sundar",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 14701,
+            "name": "Nitish Kumar Reddy",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 587,
+            "name": "Ravindra Jadeja",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 22141,
+            "name": "Gurnoor Brar",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10808,
+            "name": "Mohammed Siraj",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9311,
+            "name": "Jasprit Bumrah",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8292,
+            "name": "Kuldeep Yadav",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9428,
+            "name": "Shreyas Iyer",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 11813,
+            "name": "Ruturaj Gaikwad",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13217,
+            "name": "Arshdeep Singh",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ],
+        "team2": [
+          {
+            "id": 9494,
+            "name": "Kusal Mendis",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 13682,
+            "name": "Pathum Nissanka",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 10939,
+            "name": "Avishka Fernando",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15081,
+            "name": "Pavan Rathnayake",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13694,
+            "name": "Janith Liyanage",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 8422,
+            "name": "Dasun Shanaka",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 10926,
+            "name": "Wanindu Hasaranga",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 14251,
+            "name": "Dunith Wellalage",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 8393,
+            "name": "Dushmantha Chameera",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10938,
+            "name": "Asitha Fernando",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15067,
+            "name": "Dilshan Madushanka",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10940,
+            "name": "Kamindu Mendis",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 13930,
+            "name": "Sonal Dinusha",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 18504,
+            "name": "Maheesh Theekshana",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 46926,
+            "name": "Eshan Malinga",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ]
+      }
     },
     {
       "id": 179171,
@@ -7442,8 +8292,8 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
+      "state": "Preview",
+      "stateTitle": "Preview",
       "status": "Match starts at Dec 19, 11:30 GMT",
       "startTime": 1797679800000,
       "endTime": 1797692400000,
@@ -7518,8 +8368,8 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
+      "state": "Preview",
+      "stateTitle": "Preview",
       "status": "Match starts at Dec 19, 13:30 GMT",
       "startTime": 1797687000000,
       "endTime": 1797699600000,
@@ -7556,8 +8406,8 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
+      "state": "Preview",
+      "stateTitle": "Preview",
       "status": "Match starts at Dec 19, 15:30 GMT",
       "startTime": 1797694200000,
       "endTime": 1797706800000,
@@ -7584,6 +8434,457 @@
         "team2": []
       },
       "squads": null
+    },
+    {
+      "id": 179161,
+      "series": "Indian Softball Cricket League 2026",
+      "seriesId": 13593,
+      "matchDesc": "93rd Match, Group D",
+      "format": "T20",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Match tied",
+      "startTime": 1797607800000,
+      "endTime": 1797620400000,
+      "venue": {
+        "ground": "Acharya Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 3920,
+        "name": "MP Malwa Royals",
+        "short": "MPMR",
+        "imageId": 1133105,
+        "logo": "data/logos/1133105.png"
+      },
+      "team2": {
+        "id": 3923,
+        "name": "Punjab Golden Fighters",
+        "short": "PGF",
+        "imageId": 1133107,
+        "logo": "data/logos/1133107.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 65,
+            "wickets": 6,
+            "overs": 8.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 65,
+            "wickets": 10,
+            "overs": 7.5
+          }
+        ]
+      },
+      "squads": null
+    },
+    {
+      "id": 175473,
+      "series": "ILT20 026",
+      "seriesId": 12037,
+      "matchDesc": "Qualifier 2",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": 1319,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Gulf Giants won by 50 runs",
+      "startTime": 1797604200000,
+      "endTime": 1797616800000,
+      "venue": {
+        "ground": "Sharjah Cricket Stadium",
+        "city": "Sharjah"
+      },
+      "team1": {
+        "id": 1319,
+        "name": "Gulf Giants",
+        "short": "GG",
+        "imageId": 825009,
+        "logo": "data/logos/825009.png"
+      },
+      "team2": {
+        "id": 1298,
+        "name": "Dubai Capitals",
+        "short": "DCP",
+        "imageId": 831136,
+        "logo": "data/logos/831136.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 164,
+            "wickets": 10,
+            "overs": 19.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 114,
+            "wickets": 10,
+            "overs": 18.2
+          }
+        ]
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 55109,
+            "name": "Sagar Kalyan",
+            "tag": "WK",
+            "role": "Batter"
+          },
+          {
+            "id": 10209,
+            "name": "Heinrich Klaasen",
+            "tag": "C",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 12173,
+            "name": "Ibrahim Zadran",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 10045,
+            "name": "Liam Livingstone",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 6349,
+            "name": "David Miller",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 11315,
+            "name": "Shubham Ranjane",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 13214,
+            "name": "Azmatullah Omarzai",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1463289,
+            "name": "Haider Razzaq",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 53167,
+            "name": "Wahidullah Zadran",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10173,
+            "name": "Tabraiz Shamsi",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 11220,
+            "name": "Alzarri Joseph",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1482890,
+            "name": "Muhammad Aftab Alam",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 13213,
+            "name": "Rahmanullah Gurbaz",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15778,
+            "name": "Imran Mir",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 18143,
+            "name": "Curtis Campher",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 8435,
+            "name": "Akeal Hosein",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 13316,
+            "name": "Blessing Muzarabani",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1452386,
+            "name": "Imtiaz Khan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8589,
+            "name": "David Wiese",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 13352,
+            "name": "Alick Athanaze",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14740,
+            "name": "Awais Ahmed",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15444,
+            "name": "Meet Bhavsar",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15817,
+            "name": "Jayden Seales",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 23191,
+            "name": "Dhruv Parashar",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 35297,
+            "name": "Matiullah Khan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 50458,
+            "name": "Shamar Joseph",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1479397,
+            "name": "Sandaruwan Chinthaka",
+            "tag": null,
+            "role": "WK-Batter"
+          }
+        ],
+        "team2": [
+          {
+            "id": 7825,
+            "name": "Faf du Plessis",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 10921,
+            "name": "Tom Moores",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 10479,
+            "name": "Philip Salt",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 19767,
+            "name": "Rehan Ahmed",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 11445,
+            "name": "Rovman Powell",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 11189,
+            "name": "Hassan Khan",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 11077,
+            "name": "Karim Janat",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 15452,
+            "name": "Noor Ahmad",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1448301,
+            "name": "Muhammad Arfan",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 51658,
+            "name": "Muhammad Zuhaib",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9863,
+            "name": "Mustafizur Rahman",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9821,
+            "name": "Luke Wood",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10449,
+            "name": "Mark Adair",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 52638,
+            "name": "Haider Ali",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1482803,
+            "name": "Siyam Khan",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 14204,
+            "name": "Sediqullah Atal",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 12069,
+            "name": "Darwish Rasooli",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 10033,
+            "name": "Tom Kohler-Cadmore",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 7860,
+            "name": "Tymal Mills",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 7990,
+            "name": "Sam Billings",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 8393,
+            "name": "Dushmantha Chameera",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8422,
+            "name": "Dasun Shanaka",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 8989,
+            "name": "Marcus Stoinis",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 10448,
+            "name": "Max Holden",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 12777,
+            "name": "Matthew Potts",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 23016,
+            "name": "Aayan Afzal Khan",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 34639,
+            "name": "Usman Najeeb",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1433300,
+            "name": "Masood Gurbaz",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 1451912,
+            "name": "Anudeep Chenthamara",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1480190,
+            "name": "Awais Ali Shah",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          }
+        ]
+      }
     },
     {
       "id": 179153,
@@ -7647,7 +8948,7 @@
       "dayNight": false,
       "battingTeamId": 3883,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "JHV Won",
       "status": "Jharkhand Vanguard won by 66 runs",
       "startTime": 1797593400000,
       "endTime": 1797606000000,
@@ -10181,445 +11482,6 @@
             "name": "Momina Riasat",
             "tag": null,
             "role": "Bowler"
-          }
-        ]
-      }
-    },
-    {
-      "id": 179131,
-      "series": "Indian Softball Cricket League 2026",
-      "seriesId": 13593,
-      "matchDesc": "89th Match, Super 16 (A1 V A3)",
-      "format": "T20",
-      "matchType": "Domestic",
-      "dayNight": false,
-      "battingTeamId": 3877,
-      "state": "Complete",
-      "stateTitle": "RAJY Won",
-      "status": "Rajasthani Yodhas won by 52 runs",
-      "startTime": 1797521400000,
-      "endTime": 1797534000000,
-      "venue": {
-        "ground": "Acharya Stadium",
-        "city": "Bengaluru"
-      },
-      "team1": {
-        "id": 3877,
-        "name": "Rajasthani Yodhas",
-        "short": "RAJY",
-        "imageId": 1133065,
-        "logo": "data/logos/1133065.png"
-      },
-      "team2": {
-        "id": 3837,
-        "name": "Kadhamba Kings Goa",
-        "short": "KKG",
-        "imageId": 1133035,
-        "logo": "data/logos/1133035.jpg"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 106,
-            "wickets": 7,
-            "overs": 8.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 54,
-            "wickets": 8,
-            "overs": 8.6
-          }
-        ]
-      },
-      "squads": null
-    },
-    {
-      "id": 175463,
-      "series": "ILT20 026",
-      "seriesId": 12037,
-      "matchDesc": "Eliminator",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": 1298,
-      "state": "Complete",
-      "stateTitle": "DCP Won",
-      "status": "Dubai Capitals won by 5 runs",
-      "startTime": 1797517800000,
-      "endTime": 1797530400000,
-      "venue": {
-        "ground": "Dubai International Cricket Stadium",
-        "city": "Dubai"
-      },
-      "team1": {
-        "id": 1298,
-        "name": "Dubai Capitals",
-        "short": "DCP",
-        "imageId": 831136,
-        "logo": "data/logos/831136.png"
-      },
-      "team2": {
-        "id": 1307,
-        "name": "MI Emirates",
-        "short": "MIE",
-        "imageId": 824995,
-        "logo": "data/logos/824995.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 168,
-            "wickets": 7,
-            "overs": 19.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 163,
-            "wickets": 10,
-            "overs": 19.5
-          }
-        ]
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 9406,
-            "name": "Nicholas Pooran",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 657,
-            "name": "Kieron Pollard",
-            "tag": "C",
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 8440,
-            "name": "Kyle Mayers",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 18987,
-            "name": "Muhammad Waseem",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 20241,
-            "name": "Sanjay Krishnamurthi",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 13748,
-            "name": "Sherfane Rutherford",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 10738,
-            "name": "Rashid Khan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 13646,
-            "name": "Romario Shepherd",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 6532,
-            "name": "Chris Jordan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12247,
-            "name": "Zahoor Khan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 9793,
-            "name": "Gudakesh Motie",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1480171,
-            "name": "Raizal Nadir",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 36501,
-            "name": "AM Ghazanfar",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 13777,
-            "name": "Jordan Thompson",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 36594,
-            "name": "Ross Adair",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 52806,
-            "name": "Wasim Akram",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12332,
-            "name": "Tajinder Dhillon",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 8116,
-            "name": "Kusal Perera",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 8531,
-            "name": "Lizaad Williams",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 9493,
-            "name": "Hardus Viljoen",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 14282,
-            "name": "Fazalhaq Farooqi",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 18409,
-            "name": "James Coles",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 21091,
-            "name": "Asa Tribe",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 34557,
-            "name": "Zain Ul Abidin",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 53387,
-            "name": "Faridoon Dawoodzai",
-            "tag": null,
-            "role": "Bowler"
-          }
-        ],
-        "team2": [
-          {
-            "id": 7825,
-            "name": "Faf du Plessis",
-            "tag": "C",
-            "role": "Batter"
-          },
-          {
-            "id": 10921,
-            "name": "Tom Moores",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 10479,
-            "name": "Philip Salt",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 19767,
-            "name": "Rehan Ahmed",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 11445,
-            "name": "Rovman Powell",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 11189,
-            "name": "Hassan Khan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 11077,
-            "name": "Karim Janat",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 15452,
-            "name": "Noor Ahmad",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1448301,
-            "name": "Muhammad Arfan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 9821,
-            "name": "Luke Wood",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 51658,
-            "name": "Muhammad Zuhaib",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 10449,
-            "name": "Mark Adair",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1482803,
-            "name": "Siyam Khan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 52638,
-            "name": "Haider Ali",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 14204,
-            "name": "Sediqullah Atal",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 12069,
-            "name": "Darwish Rasooli",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 10448,
-            "name": "Max Holden",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 10033,
-            "name": "Tom Kohler-Cadmore",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 7860,
-            "name": "Tymal Mills",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 7990,
-            "name": "Sam Billings",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 8393,
-            "name": "Dushmantha Chameera",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 8422,
-            "name": "Dasun Shanaka",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 8989,
-            "name": "Marcus Stoinis",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 9863,
-            "name": "Mustafizur Rahman",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12777,
-            "name": "Matthew Potts",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 23016,
-            "name": "Aayan Afzal Khan",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 34639,
-            "name": "Usman Najeeb",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1433300,
-            "name": "Masood Gurbaz",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 1451912,
-            "name": "Anudeep Chenthamara",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1480190,
-            "name": "Awais Ali Shah",
-            "tag": null,
-            "role": "Bowling Allrounder"
           }
         ]
       }
