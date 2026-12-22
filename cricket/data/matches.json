@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:11:54.322Z",
+  "generatedAt": "2026-12-22T04:00:09.157Z",
   "matches": [
     {
       "id": 185805,
@@ -4008,7 +4008,7 @@
       "dayNight": false,
       "battingTeamId": 170,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "BRD Won",
       "status": "Baroda won by 101 runs",
       "startTime": 1797823800000,
       "endTime": 1797852600000,
@@ -4767,7 +4767,7 @@
       "dayNight": false,
       "battingTeamId": 95,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "MUM Won",
       "status": "Mumbai won by 8 wkts",
       "startTime": 1797823800000,
       "endTime": 1797852600000,
@@ -6343,7 +6343,7 @@
       "dayNight": false,
       "battingTeamId": 461,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "MNP Won",
       "status": "Manipur won by 8 wkts",
       "startTime": 1797823800000,
       "endTime": 1797852600000,
@@ -6847,7 +6847,7 @@
       "dayNight": false,
       "battingTeamId": 72,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "NEP Won",
       "status": "Nepal won by 210 runs",
       "startTime": 1797822900000,
       "endTime": 1797851700000,
@@ -7564,7 +7564,7 @@
       "dayNight": false,
       "battingTeamId": 93,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "UP Won",
       "status": "Uttar Pradesh won by 4 wkts",
       "startTime": 1797822900000,
       "endTime": 1797851700000,
@@ -8104,7 +8104,7 @@
       "dayNight": false,
       "battingTeamId": 162,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "ASM Won",
       "status": "Assam won by 3 runs",
       "startTime": 1797822900000,
       "endTime": 1797851700000,
@@ -8592,255 +8592,6 @@
           {
             "id": 1449459,
             "name": "Afia Ashima",
-            "tag": null,
-            "role": "Bowler"
-          }
-        ]
-      }
-    },
-    {
-      "id": 179465,
-      "series": "Pakistan Women tour of West Indies, 2026",
-      "seriesId": 13603,
-      "matchDesc": "3rd ODI",
-      "format": "ODI",
-      "matchType": "Women",
-      "dayNight": false,
-      "battingTeamId": 259,
-      "state": "Complete",
-      "stateTitle": "PAKW Won",
-      "status": "Pakistan Women won by 46 runs",
-      "startTime": 1797789600000,
-      "endTime": 1797818400000,
-      "venue": {
-        "ground": "Windsor Park",
-        "city": "Roseau, Dominica"
-      },
-      "team1": {
-        "id": 259,
-        "name": "Pakistan Women",
-        "short": "PAKW",
-        "imageId": 776311,
-        "logo": "data/logos/776311.png"
-      },
-      "team2": {
-        "id": 257,
-        "name": "West Indies Women",
-        "short": "WIW",
-        "imageId": 776194,
-        "logo": "data/logos/776194.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 209,
-            "wickets": 10,
-            "overs": 46.5
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 163,
-            "wickets": 10,
-            "overs": 37.4
-          }
-        ]
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 11256,
-            "name": "Hayley Matthews",
-            "tag": "C",
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 9088,
-            "name": "Shemaine Campbelle",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 38288,
-            "name": "Realeanna Grimmond",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 9095,
-            "name": "Stafanie Taylor",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 38281,
-            "name": "Naijanni Cumberbatch",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 9993,
-            "name": "Chinelle Henry",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 9089,
-            "name": "Deandra Dottin",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 23956,
-            "name": "Jannillea Glasgow",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 11255,
-            "name": "Afy Fletcher",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 15701,
-            "name": "Aaliyah Alleyne",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 38272,
-            "name": "Ashmini Munisar",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 14031,
-            "name": "Karishma Ramharack",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 15702,
-            "name": "Shawnisha Hector",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 23961,
-            "name": "Mandy Mangru",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 30287,
-            "name": "Zaida James",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 38279,
-            "name": "Jahzara Claxton",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1469216,
-            "name": "Eboni Brathwaite",
-            "tag": null,
-            "role": "Batter"
-          }
-        ],
-        "team2": [
-          {
-            "id": 19661,
-            "name": "Najiha Alvi",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 14806,
-            "name": "Fatima Sana",
-            "tag": "C",
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 26157,
-            "name": "Sadaf Shamas",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 26155,
-            "name": "Gull Feroza",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 9131,
-            "name": "Sidra Amin",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 11885,
-            "name": "Ayesha Zafar",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 11394,
-            "name": "Muneeba Ali",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 24521,
-            "name": "Tuba Hassan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 15709,
-            "name": "Syeda Aroob Shah",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 33260,
-            "name": "Umm-e-Hani",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 12275,
-            "name": "Nashra Sandhu",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12750,
-            "name": "Waheeda Akhtar",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 38622,
-            "name": "Shawaal Zulfiqar",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1427983,
-            "name": "Tasmia Rubab",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1468806,
-            "name": "Momina Riasat",
             "tag": null,
             "role": "Bowler"
           }
