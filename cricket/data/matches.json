@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:24:31.809Z",
+  "generatedAt": "2026-12-23T03:28:00.895Z",
   "matches": [
     {
       "id": 161454,
@@ -9,10 +9,10 @@
       "format": "ODI",
       "matchType": "Women",
       "dayNight": false,
-      "battingTeamId": 329,
+      "battingTeamId": 98,
       "state": "In Progress",
       "stateTitle": "In Progress",
-      "status": "Bangladesh Women opt to bat",
+      "status": "New Zealand Women need 23 runs",
       "startTime": 1797976800000,
       "endTime": 1798005600000,
       "venue": {
@@ -37,12 +37,19 @@
         "team1": [
           {
             "id": 1,
-            "runs": 67,
-            "wickets": 3,
-            "overs": 19.6
+            "runs": 162,
+            "wickets": 10,
+            "overs": 49.4
           }
         ],
-        "team2": []
+        "team2": [
+          {
+            "id": 2,
+            "runs": 140,
+            "wickets": 4,
+            "overs": 26.3
+          }
+        ]
       },
       "squads": {
         "team1": [
@@ -1399,6 +1406,158 @@
       }
     },
     {
+      "id": 166111,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group D",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 24, 03:30 GMT",
+      "startTime": 1798082100000,
+      "endTime": 1798110900000,
+      "venue": {
+        "ground": "JSCA International Stadium Complex",
+        "city": "Ranchi"
+      },
+      "team1": {
+        "id": 247,
+        "name": "Tripura",
+        "short": "TRI",
+        "imageId": 172300,
+        "logo": "data/logos/172300.png"
+      },
+      "team2": {
+        "id": 249,
+        "name": "Odisha",
+        "short": "ODSA",
+        "imageId": 776395,
+        "logo": "data/logos/776395.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166121,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group D",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 24, 03:30 GMT",
+      "startTime": 1798082100000,
+      "endTime": 1798110900000,
+      "venue": {
+        "ground": "JSCA Oval Ground",
+        "city": "Ranchi"
+      },
+      "team1": {
+        "id": 232,
+        "name": "Bengal",
+        "short": "BEN",
+        "imageId": 172285,
+        "logo": "data/logos/172285.png"
+      },
+      "team2": {
+        "id": 244,
+        "name": "Kerala",
+        "short": "KER",
+        "imageId": 172297,
+        "logo": "data/logos/172297.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166123,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group D",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 24, 03:30 GMT",
+      "startTime": 1798082100000,
+      "endTime": 1798110900000,
+      "venue": {
+        "ground": "Usha Martin Ground",
+        "city": "Ranchi"
+      },
+      "team1": {
+        "id": 93,
+        "name": "Uttar Pradesh",
+        "short": "UP",
+        "imageId": 172185,
+        "logo": "data/logos/172185.png"
+      },
+      "team2": {
+        "id": 162,
+        "name": "Assam",
+        "short": "ASM",
+        "imageId": 172230,
+        "logo": "data/logos/172230.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166133,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group D",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 24, 03:30 GMT",
+      "startTime": 1798082100000,
+      "endTime": 1798110900000,
+      "venue": {
+        "ground": "Taurian World School Ground",
+        "city": "Ranchi"
+      },
+      "team1": {
+        "id": 128,
+        "name": "Karnataka",
+        "short": "KAR",
+        "imageId": 776345,
+        "logo": "data/logos/776345.png"
+      },
+      "team2": {
+        "id": 465,
+        "name": "Puducherry",
+        "short": "PDC",
+        "imageId": 172513,
+        "logo": "data/logos/172513.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
       "id": 179287,
       "series": "Indian Softball Cricket League 2026",
       "seriesId": 13593,
@@ -1876,7 +2035,7 @@
       "dayNight": false,
       "battingTeamId": 3923,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "PGF Won",
       "status": "Punjab Golden Fighters won by 8 wkts",
       "startTime": 1797946200000,
       "endTime": 1797958800000,
@@ -2101,7 +2260,7 @@
       "dayNight": false,
       "battingTeamId": 97,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "INDW Won",
       "status": "India Women won by 154 runs",
       "startTime": 1797940800000,
       "endTime": 1797969600000,
