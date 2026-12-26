@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:26:41.352Z",
+  "generatedAt": "2026-12-26T07:33:39.829Z",
   "matches": [
     {
       "id": 151239,
@@ -10,9 +10,9 @@
       "matchType": "International",
       "dayNight": false,
       "battingTeamId": 4,
-      "state": "Lunch",
-      "stateTitle": "Lunch",
-      "status": "Day 1: Lunch Break",
+      "state": "Stumps",
+      "stateTitle": "Stumps",
+      "status": "Day 1: Stumps",
       "startTime": 1798241400000,
       "endTime": 1798612200000,
       "venue": {
@@ -37,9 +37,9 @@
         "team1": [
           {
             "id": 1,
-            "runs": 50,
-            "wickets": 2,
-            "overs": 14.6
+            "runs": 81,
+            "wickets": 3,
+            "overs": 28.6
           }
         ],
         "team2": []
@@ -251,10 +251,10 @@
       "format": "T20",
       "matchType": "League",
       "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 26, 07:05 GMT",
+      "battingTeamId": 198,
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Sydney Sixers opt to bat",
       "startTime": 1798268700000,
       "endTime": 1798281300000,
       "venue": {
@@ -276,7 +276,14 @@
         "logo": "data/logos/824979.png"
       },
       "scores": {
-        "team1": [],
+        "team1": [
+          {
+            "id": 1,
+            "runs": 53,
+            "wickets": 1,
+            "overs": 6.2
+          }
+        ],
         "team2": []
       },
       "squads": {
@@ -897,8 +904,8 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
+      "state": "Preview",
+      "stateTitle": "Preview",
       "status": "Match starts at Dec 26, 13:30 GMT",
       "startTime": 1798291800000,
       "endTime": 1798304400000,
@@ -1132,8 +1139,8 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
+      "state": "Preview",
+      "stateTitle": "Preview",
       "status": "Match starts at Dec 26, 15:30 GMT",
       "startTime": 1798299000000,
       "endTime": 1798311600000,
@@ -1588,6 +1595,766 @@
       }
     },
     {
+      "id": 175850,
+      "series": "Super Smash 2026-27",
+      "seriesId": 13347,
+      "matchDesc": "1st Match",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 02:45 GMT",
+      "startTime": 1798339500000,
+      "endTime": 1798352100000,
+      "venue": {
+        "ground": "Fitzherbert Park",
+        "city": "Palmerston North"
+      },
+      "team1": {
+        "id": 156,
+        "name": "Central Stags",
+        "short": "CEN",
+        "imageId": 172223,
+        "logo": "data/logos/172223.png"
+      },
+      "team2": {
+        "id": 314,
+        "name": "Wellington",
+        "short": "WEL",
+        "imageId": 172364,
+        "logo": "data/logos/172364.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 175851,
+      "series": "Super Smash 2026-27",
+      "seriesId": 13347,
+      "matchDesc": "2nd Match",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:15 GMT",
+      "startTime": 1798341300000,
+      "endTime": 1798353900000,
+      "venue": {
+        "ground": "Eden Park Outer Oval",
+        "city": "Auckland"
+      },
+      "team1": {
+        "id": 186,
+        "name": "Auckland",
+        "short": "AKL",
+        "imageId": 172246,
+        "logo": "data/logos/172246.png"
+      },
+      "team2": {
+        "id": 294,
+        "name": "Northern Districts",
+        "short": "ND",
+        "imageId": 172343,
+        "logo": "data/logos/172343.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166247,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group D",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798341300000,
+      "endTime": 1798370100000,
+      "venue": {
+        "ground": "JSCA International Stadium Complex",
+        "city": "Ranchi"
+      },
+      "team1": {
+        "id": 465,
+        "name": "Puducherry",
+        "short": "PDC",
+        "imageId": 172513,
+        "logo": "data/logos/172513.png"
+      },
+      "team2": {
+        "id": 162,
+        "name": "Assam",
+        "short": "ASM",
+        "imageId": 172230,
+        "logo": "data/logos/172230.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166257,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group D",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798341300000,
+      "endTime": 1798370100000,
+      "venue": {
+        "ground": "JSCA Oval Ground",
+        "city": "Ranchi"
+      },
+      "team1": {
+        "id": 244,
+        "name": "Kerala",
+        "short": "KER",
+        "imageId": 172297,
+        "logo": "data/logos/172297.png"
+      },
+      "team2": {
+        "id": 249,
+        "name": "Odisha",
+        "short": "ODSA",
+        "imageId": 776395,
+        "logo": "data/logos/776395.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166263,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group D",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798341300000,
+      "endTime": 1798370100000,
+      "venue": {
+        "ground": "Usha Martin Ground",
+        "city": "Ranchi"
+      },
+      "team1": {
+        "id": 247,
+        "name": "Tripura",
+        "short": "TRI",
+        "imageId": 172300,
+        "logo": "data/logos/172300.png"
+      },
+      "team2": {
+        "id": 232,
+        "name": "Bengal",
+        "short": "BEN",
+        "imageId": 172285,
+        "logo": "data/logos/172285.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166273,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group D",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798341300000,
+      "endTime": 1798370100000,
+      "venue": {
+        "ground": "Taurian World School Ground",
+        "city": "Ranchi"
+      },
+      "team1": {
+        "id": 128,
+        "name": "Karnataka",
+        "short": "KAR",
+        "imageId": 776345,
+        "logo": "data/logos/776345.png"
+      },
+      "team2": {
+        "id": 93,
+        "name": "Uttar Pradesh",
+        "short": "UP",
+        "imageId": 172185,
+        "logo": "data/logos/172185.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 175857,
+      "series": "Super Smash 2026-27",
+      "seriesId": 13347,
+      "matchDesc": "3rd Match",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:20 GMT",
+      "startTime": 1798341600000,
+      "endTime": 1798354200000,
+      "venue": {
+        "ground": "Molyneux Park",
+        "city": "Alexandra"
+      },
+      "team1": {
+        "id": 105,
+        "name": "Otago",
+        "short": "OTG",
+        "imageId": 172197,
+        "logo": "data/logos/172197.png"
+      },
+      "team2": {
+        "id": 312,
+        "name": "Canterbury",
+        "short": "CNTBRY",
+        "imageId": 172362,
+        "logo": "data/logos/172362.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166143,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group A",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "Niranjan Shah Stadium, Khandheri",
+        "city": "Rajkot"
+      },
+      "team1": {
+        "id": 92,
+        "name": "Tamil Nadu",
+        "short": "TN",
+        "imageId": 172184,
+        "logo": "data/logos/172184.png"
+      },
+      "team2": {
+        "id": 170,
+        "name": "Baroda",
+        "short": "BRD",
+        "imageId": 172238,
+        "logo": "data/logos/172238.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166147,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group A",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "Niranjan Shah Stadium C",
+        "city": "Rajkot"
+      },
+      "team1": {
+        "id": 248,
+        "name": "Vidarbha",
+        "short": "VID",
+        "imageId": 172301,
+        "logo": "data/logos/172301.png"
+      },
+      "team2": {
+        "id": 460,
+        "name": "Bihar",
+        "short": "BIH",
+        "imageId": 172508,
+        "logo": "data/logos/172508.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166157,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group A",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "Sanosara Cricket Ground A",
+        "city": "Rajkot"
+      },
+      "team1": {
+        "id": 467,
+        "name": "Uttarakhand",
+        "short": "UTK",
+        "imageId": 172515,
+        "logo": "data/logos/172515.png"
+      },
+      "team2": {
+        "id": 241,
+        "name": "Andhra",
+        "short": "AP",
+        "imageId": 172294,
+        "logo": "data/logos/172294.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166163,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group A",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "Sanosara Cricket Ground B",
+        "city": "Rajkot"
+      },
+      "team1": {
+        "id": 246,
+        "name": "Railways",
+        "short": "RLYS",
+        "imageId": 172299,
+        "logo": "data/logos/172299.png"
+      },
+      "team2": {
+        "id": 167,
+        "name": "Madhya Pradesh",
+        "short": "MP",
+        "imageId": 172236,
+        "logo": "data/logos/172236.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166170,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group B",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "M. Chinnaswamy Stadium",
+        "city": "Bengaluru"
+      },
+      "team1": {
+        "id": 94,
+        "name": "Saurashtra",
+        "short": "SAUR",
+        "imageId": 172186,
+        "logo": "data/logos/172186.png"
+      },
+      "team2": {
+        "id": 200,
+        "name": "Haryana",
+        "short": "HAR",
+        "imageId": 172260,
+        "logo": "data/logos/172260.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166173,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group B",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "KSCA Cricket Ground",
+        "city": "Alur"
+      },
+      "team1": {
+        "id": 242,
+        "name": "Hyderabad",
+        "short": "HYD",
+        "imageId": 172295,
+        "logo": "data/logos/172295.png"
+      },
+      "team2": {
+        "id": 243,
+        "name": "Jharkhand",
+        "short": "JHKD",
+        "imageId": 172296,
+        "logo": "data/logos/172296.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166183,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group B",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "KSCA Cricket (2) Ground",
+        "city": "Alur"
+      },
+      "team1": {
+        "id": 163,
+        "name": "Gujarat",
+        "short": "GUJ",
+        "imageId": 172232,
+        "logo": "data/logos/172232.png"
+      },
+      "team2": {
+        "id": 95,
+        "name": "Mumbai",
+        "short": "MUM",
+        "imageId": 172187,
+        "logo": "data/logos/172187.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166193,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group B",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "KSCA Cricket (3) Ground",
+        "city": "Alur"
+      },
+      "team1": {
+        "id": 252,
+        "name": "Jammu and Kashmir",
+        "short": "JK",
+        "imageId": 172305,
+        "logo": "data/logos/172305.png"
+      },
+      "team2": {
+        "id": 250,
+        "name": "Services",
+        "short": "SER",
+        "imageId": 172303,
+        "logo": "data/logos/172303.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166203,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group C",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "Narendra Modi Stadium B Ground",
+        "city": "Ahmedabad"
+      },
+      "team1": {
+        "id": 595,
+        "name": "Chandigarh",
+        "short": "CDG",
+        "imageId": 244269,
+        "logo": "data/logos/244269.png"
+      },
+      "team2": {
+        "id": 254,
+        "name": "Maharashtra",
+        "short": "MAH",
+        "imageId": 172307,
+        "logo": "data/logos/172307.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166213,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group C",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "Gujarat College Ground",
+        "city": "Ahmedabad"
+      },
+      "team1": {
+        "id": 375,
+        "name": "Chhattisgarh",
+        "short": "CG",
+        "imageId": 172428,
+        "logo": "data/logos/172428.png"
+      },
+      "team2": {
+        "id": 171,
+        "name": "Rajasthan",
+        "short": "RAJ",
+        "imageId": 172239,
+        "logo": "data/logos/172239.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166223,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group C",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "ADSA Railways Cricket Ground",
+        "city": "Ahmedabad"
+      },
+      "team1": {
+        "id": 251,
+        "name": "Himachal Pradesh",
+        "short": "HP",
+        "imageId": 172304,
+        "logo": "data/logos/172304.png"
+      },
+      "team2": {
+        "id": 81,
+        "name": "Delhi",
+        "short": "DEL",
+        "imageId": 172175,
+        "logo": "data/logos/172175.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 166237,
+      "series": "Vijay Hazare Trophy Elite 2026-27",
+      "seriesId": 12442,
+      "matchDesc": "Group C",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "Narendra Modi Stadium A Ground",
+        "city": "Ahmedabad"
+      },
+      "team1": {
+        "id": 245,
+        "name": "Punjab",
+        "short": "PUN",
+        "imageId": 172298,
+        "logo": "data/logos/172298.png"
+      },
+      "team2": {
+        "id": 253,
+        "name": "Goa",
+        "short": "GOA",
+        "imageId": 172306,
+        "logo": "data/logos/172306.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
+      "id": 163303,
+      "series": "Vijay Hazare Trophy Plate 2026",
+      "seriesId": 12444,
+      "matchDesc": "Final",
+      "format": "ODI",
+      "matchType": "Domestic",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 27, 03:30 GMT",
+      "startTime": 1798342200000,
+      "endTime": 1798371000000,
+      "venue": {
+        "ground": "Holkar Stadium",
+        "city": "Indore"
+      },
+      "team1": {
+        "id": 466,
+        "name": "Sikkim",
+        "short": "SKM",
+        "imageId": 172514,
+        "logo": "data/logos/172514.png"
+      },
+      "team2": {
+        "id": 462,
+        "name": "Meghalaya",
+        "short": "MGLY",
+        "imageId": 172510,
+        "logo": "data/logos/172510.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
+    },
+    {
       "id": 179361,
       "series": "Indian Softball Cricket League 2026",
       "seriesId": 13593,
@@ -1597,7 +2364,7 @@
       "dayNight": false,
       "battingTeamId": 3900,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "RCBNG Won",
       "status": "Real Challengers Bengaluru won by 9 wkts",
       "startTime": 1798212600000,
       "endTime": 1798225200000,
@@ -2482,261 +3249,6 @@
             "id": 1475079,
             "name": "Shermukhammad Shermatov",
             "tag": "C",
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1475090,
-            "name": "Luqman Hussan",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1475112,
-            "name": "Nikhil",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1475123,
-            "name": "Asadbek Musaev",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1475136,
-            "name": "Oybek Qudratov",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1475147,
-            "name": "Azizjon Khasanov",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1486114,
-            "name": "Ibodullaev Nazarali Ugli",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1486115,
-            "name": "Mamarasulov Bakhtiyor Ugli",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1486116,
-            "name": "Aziz Moiz Ul",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1486118,
-            "name": "Muhammad Adil",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1486119,
-            "name": "Shivam Kumar",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1486121,
-            "name": "Ali Mumtaz",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1486122,
-            "name": "Gaybullaev Azizovich",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1486123,
-            "name": "Asad Ullah",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1486140,
-            "name": "Sayed Mansoor",
-            "tag": null,
-            "role": "Batter"
-          }
-        ]
-      }
-    },
-    {
-      "id": 185812,
-      "series": "Uzbekistan tour of Thailand, 2026",
-      "seriesId": 13780,
-      "matchDesc": "3rd T20I",
-      "format": "T20",
-      "matchType": "International",
-      "dayNight": false,
-      "battingTeamId": 384,
-      "state": "Complete",
-      "stateTitle": "THAI Won",
-      "status": "Thailand won by 77 runs",
-      "startTime": 1798165800000,
-      "endTime": 1798178400000,
-      "venue": {
-        "ground": "Terdthai Cricket Ground",
-        "city": "Bangkok"
-      },
-      "team1": {
-        "id": 384,
-        "name": "Thailand",
-        "short": "THAI",
-        "imageId": 172437,
-        "logo": "data/logos/172437.jpg"
-      },
-      "team2": {
-        "id": 3433,
-        "name": "Uzbekistan",
-        "short": "UZ",
-        "imageId": 1011873,
-        "logo": "data/logos/1011873.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 138,
-            "wickets": 7,
-            "overs": 19.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 61,
-            "wickets": 10,
-            "overs": 16.5
-          }
-        ]
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 17890,
-            "name": "Phiriyapong Suanchuai",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 55319,
-            "name": "Austin Lazarus",
-            "tag": "C",
-            "role": "Bowler"
-          },
-          {
-            "id": 2237,
-            "name": "Jandre Coetzee",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 15169,
-            "name": "Chanchai Pengkumta",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 17910,
-            "name": "Nopphon Senamontree",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 27949,
-            "name": "Yodsak Saranonnakkun",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 27961,
-            "name": "Chaloemwong Chatphaisan",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 27968,
-            "name": "Thanadon Buri",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 27989,
-            "name": "Sarawut Maliwan",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 28012,
-            "name": "Phanuphong Thongsa",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 43143,
-            "name": "Satarut Rungrueang",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 47570,
-            "name": "Akshaykumar Yadav",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 55326,
-            "name": "Mukesh Thakur",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 55659,
-            "name": "Wiraphan Ngowhuad",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1475046,
-            "name": "Aruesanan Wichakam",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1475210,
-            "name": "Pattarapol Jirapatananukul",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1475239,
-            "name": "Phatummakan Donkaew",
-            "tag": null,
-            "role": "Batting Allrounder"
-          }
-        ],
-        "team2": [
-          {
-            "id": 1475079,
-            "name": "Shermukhammad Shermatov",
-            "tag": "C",
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1486120,
-            "name": "Prakash Ujjwal",
-            "tag": "WK",
             "role": "Bowling Allrounder"
           },
           {
