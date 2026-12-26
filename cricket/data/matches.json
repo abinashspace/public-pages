@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:25:05.334Z",
+  "generatedAt": "2026-12-26T01:26:41.352Z",
   "matches": [
     {
       "id": 151239,
@@ -9,10 +9,10 @@
       "format": "TEST",
       "matchType": "International",
       "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 25, 23:30 GMT",
+      "battingTeamId": 4,
+      "state": "Lunch",
+      "stateTitle": "Lunch",
+      "status": "Day 1: Lunch Break",
       "startTime": 1798241400000,
       "endTime": 1798612200000,
       "venue": {
@@ -34,7 +34,14 @@
         "logo": "data/logos/776333.png"
       },
       "scores": {
-        "team1": [],
+        "team1": [
+          {
+            "id": 1,
+            "runs": 50,
+            "wickets": 2,
+            "overs": 14.6
+          }
+        ],
         "team2": []
       },
       "squads": {
