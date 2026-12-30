@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:31:34.026Z",
+  "generatedAt": "2026-12-30T03:09:27.296Z",
   "matches": [
     {
       "id": 151239,
@@ -10,9 +10,9 @@
       "matchType": "International",
       "dayNight": false,
       "battingTeamId": 4,
-      "state": "Stumps",
-      "stateTitle": "Stumps",
-      "status": "Day 4: Stumps - Australia lead by 87 runs",
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Day 5: 2nd Session - Australia lead by 177 runs",
       "startTime": 1798241400000,
       "endTime": 1798612200000,
       "venue": {
@@ -43,9 +43,9 @@
           },
           {
             "id": 3,
-            "runs": 233,
-            "wickets": 4,
-            "overs": 77.6
+            "runs": 323,
+            "wickets": 7,
+            "overs": 110.6
           }
         ],
         "team2": [
@@ -1172,6 +1172,393 @@
       }
     },
     {
+      "id": 175861,
+      "series": "Super Smash 2026-27",
+      "seriesId": 13347,
+      "matchDesc": "4th Match",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": 186,
+      "state": "In Progress",
+      "stateTitle": "In Progress",
+      "status": "Auckland opt to bat",
+      "startTime": 1798598700000,
+      "endTime": 1798611300000,
+      "venue": {
+        "ground": "Hagley Oval",
+        "city": "Christchurch"
+      },
+      "team1": {
+        "id": 186,
+        "name": "Auckland",
+        "short": "AKL",
+        "imageId": 172246,
+        "logo": "data/logos/172246.png"
+      },
+      "team2": {
+        "id": 312,
+        "name": "Canterbury",
+        "short": "CNTBRY",
+        "imageId": 172362,
+        "logo": "data/logos/172362.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 47,
+            "wickets": 2,
+            "overs": 4.3
+          }
+        ],
+        "team2": []
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 18612,
+            "name": "Mitchell Hay",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 10697,
+            "name": "Cole McConchie",
+            "tag": "C",
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 8516,
+            "name": "Chad Bowes",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 24585,
+            "name": "Matthew Boyle",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15204,
+            "name": "Rhys Mariu",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 9434,
+            "name": "Leo Carter",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13369,
+            "name": "Angus McKenzie",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1468148,
+            "name": "LLB Harper",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53832,
+            "name": "Matt Rowe",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 13157,
+            "name": "Fraser Sheat",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14236,
+            "name": "Raunaq Kapur",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1447105,
+            "name": "Scott Janett",
+            "tag": null,
+            "role": "Batter"
+          }
+        ],
+        "team2": [
+          {
+            "id": 8555,
+            "name": "Cam Fletcher",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15195,
+            "name": "Adithya Ashok",
+            "tag": "C",
+            "role": "Bowler"
+          },
+          {
+            "id": 11176,
+            "name": "Dale Phillips",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15923,
+            "name": "Simon Keene",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 53800,
+            "name": "Lachlan Stackpole",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 16682,
+            "name": "Ryan Harrison",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8983,
+            "name": "James Neesham",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1447109,
+            "name": "Siddhesh Dixit",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 55368,
+            "name": "Angus Olliver",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14358,
+            "name": "Ben Lister",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15203,
+            "name": "Jock McKenzie",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1433437,
+            "name": "Samrath Singh",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 11927,
+            "name": "Sean Solia",
+            "tag": null,
+            "role": "Batter"
+          }
+        ]
+      }
+    },
+    {
+      "id": 175871,
+      "series": "Super Smash 2026-27",
+      "seriesId": 13347,
+      "matchDesc": "5th Match",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Toss",
+      "stateTitle": "Toss",
+      "status": "Otago opt to bat",
+      "startTime": 1798600800000,
+      "endTime": 1798613400000,
+      "venue": {
+        "ground": "Molyneux Park",
+        "city": "Alexandra"
+      },
+      "team1": {
+        "id": 105,
+        "name": "Otago",
+        "short": "OTG",
+        "imageId": 172197,
+        "logo": "data/logos/172197.png"
+      },
+      "team2": {
+        "id": 314,
+        "name": "Wellington",
+        "short": "WEL",
+        "imageId": 172364,
+        "logo": "data/logos/172364.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 13338,
+            "name": "Max Chu",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 11926,
+            "name": "Jack Boyle",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 23056,
+            "name": "Jacob Cumming",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 24311,
+            "name": "Thorn Parkes",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 53790,
+            "name": "Tom Jones",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14514,
+            "name": "Troy Johnson",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13365,
+            "name": "Ben Lockrose",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53814,
+            "name": "Zac Cumming",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 12444,
+            "name": "Danru Ferns",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 11332,
+            "name": "Matthew Bacon",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15704,
+            "name": "Jarrod McKay",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1428055,
+            "name": "Ruben Clinton",
+            "tag": null,
+            "role": "Batter"
+          }
+        ],
+        "team2": [
+          {
+            "id": 13366,
+            "name": "Callum McLachlan",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 18567,
+            "name": "James Hartshorn",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 1468566,
+            "name": "Sam Morgan",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15567,
+            "name": "Nick Greenwood",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 41442,
+            "name": "Muhammad Abbas",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 15207,
+            "name": "Jesse Tashkoff",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 53853,
+            "name": "Oscar Jackson",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 41694,
+            "name": "Gareth Severin",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 11145,
+            "name": "Henry Shipley",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 12215,
+            "name": "Peter Younghusband",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1433174,
+            "name": "Yahya Zeb",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53846,
+            "name": "Ryan Tsourgas",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ]
+      }
+    },
+    {
       "id": 185758,
       "series": "Philippines Women tour of Indonesia, 2026",
       "seriesId": 13773,
@@ -1420,386 +1807,6 @@
             "name": "Sheena Cabang",
             "tag": null,
             "role": "Batter"
-          }
-        ]
-      }
-    },
-    {
-      "id": 175861,
-      "series": "Super Smash 2026-27",
-      "seriesId": 13347,
-      "matchDesc": "4th Match",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 30, 02:45 GMT",
-      "startTime": 1798598700000,
-      "endTime": 1798611300000,
-      "venue": {
-        "ground": "Hagley Oval",
-        "city": "Christchurch"
-      },
-      "team1": {
-        "id": 312,
-        "name": "Canterbury",
-        "short": "CNTBRY",
-        "imageId": 172362,
-        "logo": "data/logos/172362.png"
-      },
-      "team2": {
-        "id": 186,
-        "name": "Auckland",
-        "short": "AKL",
-        "imageId": 172246,
-        "logo": "data/logos/172246.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 18612,
-            "name": "Mitchell Hay",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 10697,
-            "name": "Cole McConchie",
-            "tag": "C",
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 8516,
-            "name": "Chad Bowes",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 24585,
-            "name": "Matthew Boyle",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 15204,
-            "name": "Rhys Mariu",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 9434,
-            "name": "Leo Carter",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13369,
-            "name": "Angus McKenzie",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1468148,
-            "name": "LLB Harper",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 53832,
-            "name": "Matt Rowe",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 13157,
-            "name": "Fraser Sheat",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 14236,
-            "name": "Raunaq Kapur",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1447105,
-            "name": "Scott Janett",
-            "tag": null,
-            "role": "Batter"
-          }
-        ],
-        "team2": [
-          {
-            "id": 8555,
-            "name": "Cam Fletcher",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 15195,
-            "name": "Adithya Ashok",
-            "tag": "C",
-            "role": "Bowler"
-          },
-          {
-            "id": 11176,
-            "name": "Dale Phillips",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 15923,
-            "name": "Simon Keene",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 53800,
-            "name": "Lachlan Stackpole",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 16682,
-            "name": "Ryan Harrison",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 8983,
-            "name": "James Neesham",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1447109,
-            "name": "Siddhesh Dixit",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 55368,
-            "name": "Angus Olliver",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 14358,
-            "name": "Ben Lister",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 15203,
-            "name": "Jock McKenzie",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 1433437,
-            "name": "Samrath Singh",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 11927,
-            "name": "Sean Solia",
-            "tag": null,
-            "role": "Batter"
-          }
-        ]
-      }
-    },
-    {
-      "id": 175871,
-      "series": "Super Smash 2026-27",
-      "seriesId": 13347,
-      "matchDesc": "5th Match",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Preview",
-      "stateTitle": "Preview",
-      "status": "Match starts at Dec 30, 03:20 GMT",
-      "startTime": 1798600800000,
-      "endTime": 1798613400000,
-      "venue": {
-        "ground": "Molyneux Park",
-        "city": "Alexandra"
-      },
-      "team1": {
-        "id": 105,
-        "name": "Otago",
-        "short": "OTG",
-        "imageId": 172197,
-        "logo": "data/logos/172197.png"
-      },
-      "team2": {
-        "id": 314,
-        "name": "Wellington",
-        "short": "WEL",
-        "imageId": 172364,
-        "logo": "data/logos/172364.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 13338,
-            "name": "Max Chu",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 11926,
-            "name": "Jack Boyle",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 23056,
-            "name": "Jacob Cumming",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 24311,
-            "name": "Thorn Parkes",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 53790,
-            "name": "Tom Jones",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 14514,
-            "name": "Troy Johnson",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13365,
-            "name": "Ben Lockrose",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 53814,
-            "name": "Zac Cumming",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 12444,
-            "name": "Danru Ferns",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 11332,
-            "name": "Matthew Bacon",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 15704,
-            "name": "Jarrod McKay",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1428055,
-            "name": "Ruben Clinton",
-            "tag": null,
-            "role": "Batter"
-          }
-        ],
-        "team2": [
-          {
-            "id": 13366,
-            "name": "Callum McLachlan",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 18567,
-            "name": "James Hartshorn",
-            "tag": "C",
-            "role": "Batter"
-          },
-          {
-            "id": 1468566,
-            "name": "Sam Morgan",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 15567,
-            "name": "Nick Greenwood",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 41442,
-            "name": "Muhammad Abbas",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 15207,
-            "name": "Jesse Tashkoff",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 53853,
-            "name": "Oscar Jackson",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 41694,
-            "name": "Gareth Severin",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 11145,
-            "name": "Henry Shipley",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12215,
-            "name": "Peter Younghusband",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1433174,
-            "name": "Yahya Zeb",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 53846,
-            "name": "Ryan Tsourgas",
-            "tag": null,
-            "role": "Bowler"
           }
         ]
       }
@@ -2930,6 +2937,44 @@
           }
         ]
       }
+    },
+    {
+      "id": 185760,
+      "series": "Philippines Women tour of Indonesia, 2026",
+      "seriesId": 13773,
+      "matchDesc": "5th T20I",
+      "format": "T20",
+      "matchType": "Women",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Upcoming",
+      "stateTitle": "Upcoming Match",
+      "status": "Match starts at Dec 31, 01:30 GMT",
+      "startTime": 1798680600000,
+      "endTime": 1798693200000,
+      "venue": {
+        "ground": "Udayana Cricket Ground",
+        "city": "Bali"
+      },
+      "team1": {
+        "id": 484,
+        "name": "Indonesia Women",
+        "short": "IDNW",
+        "imageId": 172532,
+        "logo": "data/logos/172532.png"
+      },
+      "team2": {
+        "id": 1514,
+        "name": "Philippines Women",
+        "short": "PHIW",
+        "imageId": 307469,
+        "logo": "data/logos/307469.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": null
     },
     {
       "id": 169781,
@@ -4507,7 +4552,7 @@
       "dayNight": false,
       "battingTeamId": 241,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "AP Won",
       "status": "Andhra won by 9 wkts",
       "startTime": 1798515000000,
       "endTime": 1798543800000,
@@ -5047,7 +5092,7 @@
       "dayNight": false,
       "battingTeamId": 248,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "VID Won",
       "status": "Vidarbha won by 5 wkts",
       "startTime": 1798515000000,
       "endTime": 1798543800000,
