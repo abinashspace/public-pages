@@ -1,224 +1,6 @@
 {
-  "generatedAt": "2027-01-01T08:47:26.362Z",
+  "generatedAt": "2027-01-01T16:59:41.687Z",
   "matches": [
-    {
-      "id": 167571,
-      "series": "Big Bash League 2026-27",
-      "seriesId": 12731,
-      "matchDesc": "20th Match",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": 194,
-      "state": "In Progress",
-      "stateTitle": "In Progress",
-      "status": "Brisbane Heat opt to bowl",
-      "startTime": 1798791300000,
-      "endTime": 1798803900000,
-      "venue": {
-        "ground": "The Gabba",
-        "city": "Brisbane"
-      },
-      "team1": {
-        "id": 194,
-        "name": "Hobart Hurricanes",
-        "short": "HBH",
-        "imageId": 824981,
-        "logo": "data/logos/824981.png"
-      },
-      "team2": {
-        "id": 193,
-        "name": "Brisbane Heat",
-        "short": "BRH",
-        "imageId": 824979,
-        "logo": "data/logos/824979.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 31,
-            "wickets": 1,
-            "overs": 3.2
-          }
-        ],
-        "team2": []
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 13346,
-            "name": "Nathan McSweeney",
-            "tag": "C",
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 8500,
-            "name": "Jimmy Peirson",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 53786,
-            "name": "Hugh Weibgen",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 22081,
-            "name": "Tim Robinson",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 10182,
-            "name": "Marnus Labuschagne",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 52428,
-            "name": "Bevon Jacobs",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13120,
-            "name": "Max Bryant",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 8509,
-            "name": "Jack Wildermuth",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 9522,
-            "name": "Tom Curran",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 11689,
-            "name": "Xavier Bartlett",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 13143,
-            "name": "Spencer Johnson",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 53776,
-            "name": "Callum Vidler",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 1467390,
-            "name": "Thomas Balkin",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 6635,
-            "name": "Usman Khawaja",
-            "tag": null,
-            "role": "Batter"
-          }
-        ],
-        "team2": [
-          {
-            "id": 10384,
-            "name": "Shai Hope",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 15480,
-            "name": "Nathan Ellis",
-            "tag": "C",
-            "role": "Bowler"
-          },
-          {
-            "id": 23361,
-            "name": "Will Prestwidge",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 8646,
-            "name": "Beau Webster",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 9453,
-            "name": "Ben McDermott",
-            "tag": null,
-            "role": "WK-Batter"
-          },
-          {
-            "id": 12338,
-            "name": "Nikhil Chaudhary",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 13169,
-            "name": "Tim David",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 11049,
-            "name": "Nick Hobson",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13794,
-            "name": "Rishad Hossain",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 8642,
-            "name": "Adam Zampa",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 9572,
-            "name": "Billy Stanlake",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1449141,
-            "name": "Marcus Bean",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 36083,
-            "name": "Iain Carlisle",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 17937,
-            "name": "Tim Ward",
-            "tag": null,
-            "role": "Batter"
-          }
-        ]
-      }
-    },
     {
       "id": 175881,
       "series": "Super Smash 2026-27",
@@ -228,8 +10,8 @@
       "matchType": "League",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
+      "state": "Preview",
+      "stateTitle": "Preview",
       "status": "Match starts at Jan 02, 02:45 GMT",
       "startTime": 1798857900000,
       "endTime": 1798870500000,
@@ -255,7 +37,156 @@
         "team1": [],
         "team2": []
       },
-      "squads": null
+      "squads": {
+        "team1": [
+          {
+            "id": 10698,
+            "name": "Dane Cleaver",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 10701,
+            "name": "Tom Bruce",
+            "tag": "C",
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 13469,
+            "name": "Llew Johnson",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 33864,
+            "name": "Curtis Heaphy",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 10729,
+            "name": "Josh Clarkson",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1449627,
+            "name": "Sam Cassidy",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 15748,
+            "name": "Jake Gibson",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 15769,
+            "name": "Jayden Lennox",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 10703,
+            "name": "Ajaz Patel",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1464791,
+            "name": "Oscar Mabin",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 39167,
+            "name": "Angus Schaw",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9900,
+            "name": "Brett Randell",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ],
+        "team2": [
+          {
+            "id": 18612,
+            "name": "Mitchell Hay",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 10697,
+            "name": "Cole McConchie",
+            "tag": "C",
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 8516,
+            "name": "Chad Bowes",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 24585,
+            "name": "Matthew Boyle",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15204,
+            "name": "Rhys Mariu",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 9434,
+            "name": "Leo Carter",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13369,
+            "name": "Angus McKenzie",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1468148,
+            "name": "LLB Harper",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53832,
+            "name": "Matt Rowe",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 13157,
+            "name": "Fraser Sheat",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14236,
+            "name": "Raunaq Kapur",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 1447105,
+            "name": "Scott Janett",
+            "tag": null,
+            "role": "Batter"
+          }
+        ]
+      }
     },
     {
       "id": 175890,
@@ -266,8 +197,8 @@
       "matchType": "League",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
+      "state": "Preview",
+      "stateTitle": "Preview",
       "status": "Match starts at Jan 02, 02:45 GMT",
       "startTime": 1798857900000,
       "endTime": 1798870500000,
@@ -293,45 +224,174 @@
         "team1": [],
         "team2": []
       },
-      "squads": null
-    },
-    {
-      "id": 175897,
-      "series": "Super Smash 2026-27",
-      "seriesId": 13347,
-      "matchDesc": "9th Match",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Jan 02, 03:15 GMT",
-      "startTime": 1798859700000,
-      "endTime": 1798872300000,
-      "venue": {
-        "ground": "Basin Reserve",
-        "city": "Wellington"
-      },
-      "team1": {
-        "id": 314,
-        "name": "Wellington",
-        "short": "WEL",
-        "imageId": 172364,
-        "logo": "data/logos/172364.png"
-      },
-      "team2": {
-        "id": 105,
-        "name": "Otago",
-        "short": "OTG",
-        "imageId": 172197,
-        "logo": "data/logos/172197.png"
-      },
-      "scores": {
-        "team1": [],
-        "team2": []
-      },
-      "squads": null
+      "squads": {
+        "team1": [
+          {
+            "id": 8559,
+            "name": "Robert ODonnell",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 15206,
+            "name": "Ben Pomare",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 13339,
+            "name": "Katene Clarke",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 10716,
+            "name": "Brett Hampton",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 10745,
+            "name": "Nick Kelly",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 1463889,
+            "name": "Xavier Bell",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 9511,
+            "name": "Scott Kuggeleijn",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 15197,
+            "name": "Kristian Clarke",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15205,
+            "name": "Tim Pringle",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 18638,
+            "name": "Josh Brown",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1465709,
+            "name": "James Naylor",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 11929,
+            "name": "Henry Cooper",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 11173,
+            "name": "Zak Gibson",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8550,
+            "name": "Joe Carter",
+            "tag": null,
+            "role": "Batter"
+          }
+        ],
+        "team2": [
+          {
+            "id": 8555,
+            "name": "Cam Fletcher",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15195,
+            "name": "Adithya Ashok",
+            "tag": "C",
+            "role": "Bowler"
+          },
+          {
+            "id": 11176,
+            "name": "Dale Phillips",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15923,
+            "name": "Simon Keene",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 11927,
+            "name": "Sean Solia",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 53800,
+            "name": "Lachlan Stackpole",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 16682,
+            "name": "Ryan Harrison",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8983,
+            "name": "James Neesham",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 15203,
+            "name": "Jock McKenzie",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 55368,
+            "name": "Angus Olliver",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 14358,
+            "name": "Ben Lister",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1433437,
+            "name": "Samrath Singh",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1447109,
+            "name": "Siddhesh Dixit",
+            "tag": null,
+            "role": "Batter"
+          }
+        ]
+      }
     },
     {
       "id": 166437,
@@ -342,11 +402,11 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Jan 02, 03:30 GMT",
-      "startTime": 1798860600000,
-      "endTime": 1798889400000,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Jan 02, 03:00 GMT",
+      "startTime": 1798858800000,
+      "endTime": 1798887600000,
       "venue": {
         "ground": "ACA-VDCA Cricket Stadium",
         "city": "Visakhapatnam"
@@ -601,11 +661,11 @@
       "matchType": "Domestic",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
-      "status": "Match starts at Jan 02, 03:30 GMT",
-      "startTime": 1798860600000,
-      "endTime": 1798889400000,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Jan 02, 03:00 GMT",
+      "startTime": 1798858800000,
+      "endTime": 1798887600000,
       "venue": {
         "ground": "Dr PVG Raju ACA Sports Complex",
         "city": "Vizianagaram, Andhra Pradesh"
@@ -858,6 +918,193 @@
       }
     },
     {
+      "id": 175897,
+      "series": "Super Smash 2026-27",
+      "seriesId": 13347,
+      "matchDesc": "9th Match",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": null,
+      "state": "Preview",
+      "stateTitle": "Preview",
+      "status": "Match starts at Jan 02, 03:15 GMT",
+      "startTime": 1798859700000,
+      "endTime": 1798872300000,
+      "venue": {
+        "ground": "Basin Reserve",
+        "city": "Wellington"
+      },
+      "team1": {
+        "id": 314,
+        "name": "Wellington",
+        "short": "WEL",
+        "imageId": 172364,
+        "logo": "data/logos/172364.png"
+      },
+      "team2": {
+        "id": 105,
+        "name": "Otago",
+        "short": "OTG",
+        "imageId": 172197,
+        "logo": "data/logos/172197.png"
+      },
+      "scores": {
+        "team1": [],
+        "team2": []
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 13366,
+            "name": "Callum McLachlan",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 18567,
+            "name": "James Hartshorn",
+            "tag": "C",
+            "role": "Batter"
+          },
+          {
+            "id": 1468566,
+            "name": "Sam Morgan",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 15567,
+            "name": "Nick Greenwood",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 41442,
+            "name": "Muhammad Abbas",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 15207,
+            "name": "Jesse Tashkoff",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 53853,
+            "name": "Oscar Jackson",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 41694,
+            "name": "Gareth Severin",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 11145,
+            "name": "Henry Shipley",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 12215,
+            "name": "Peter Younghusband",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1433174,
+            "name": "Yahya Zeb",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53846,
+            "name": "Ryan Tsourgas",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ],
+        "team2": [
+          {
+            "id": 13338,
+            "name": "Max Chu",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 23056,
+            "name": "Jacob Cumming",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 11926,
+            "name": "Jack Boyle",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 24311,
+            "name": "Thorn Parkes",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 53790,
+            "name": "Tom Jones",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13365,
+            "name": "Ben Lockrose",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53814,
+            "name": "Zac Cumming",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 12444,
+            "name": "Danru Ferns",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 15704,
+            "name": "Jarrod McKay",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1428055,
+            "name": "Ruben Clinton",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 14514,
+            "name": "Troy Johnson",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 11332,
+            "name": "Matthew Bacon",
+            "tag": null,
+            "role": "Bowler"
+          }
+        ]
+      }
+    },
+    {
       "id": 167573,
       "series": "Big Bash League 2026-27",
       "seriesId": 12731,
@@ -866,8 +1113,8 @@
       "matchType": "League",
       "dayNight": false,
       "battingTeamId": null,
-      "state": "Upcoming",
-      "stateTitle": "Upcoming Match",
+      "state": "Preview",
+      "stateTitle": "Preview",
       "status": "Match starts at Jan 02, 08:15 GMT",
       "startTime": 1798877700000,
       "endTime": 1798890300000,
@@ -1117,6 +1364,231 @@
       }
     },
     {
+      "id": 167571,
+      "series": "Big Bash League 2026-27",
+      "seriesId": 12731,
+      "matchDesc": "20th Match",
+      "format": "T20",
+      "matchType": "League",
+      "dayNight": false,
+      "battingTeamId": 193,
+      "state": "Complete",
+      "stateTitle": "Complete",
+      "status": "Brisbane Heat won by 8 wkts",
+      "startTime": 1798791300000,
+      "endTime": 1798803900000,
+      "venue": {
+        "ground": "The Gabba",
+        "city": "Brisbane"
+      },
+      "team1": {
+        "id": 194,
+        "name": "Hobart Hurricanes",
+        "short": "HBH",
+        "imageId": 824981,
+        "logo": "data/logos/824981.png"
+      },
+      "team2": {
+        "id": 193,
+        "name": "Brisbane Heat",
+        "short": "BRH",
+        "imageId": 824979,
+        "logo": "data/logos/824979.png"
+      },
+      "scores": {
+        "team1": [
+          {
+            "id": 1,
+            "runs": 155,
+            "wickets": 7,
+            "overs": 19.6
+          }
+        ],
+        "team2": [
+          {
+            "id": 2,
+            "runs": 159,
+            "wickets": 2,
+            "overs": 17.4
+          }
+        ]
+      },
+      "squads": {
+        "team1": [
+          {
+            "id": 13346,
+            "name": "Nathan McSweeney",
+            "tag": "C",
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 8500,
+            "name": "Jimmy Peirson",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 53786,
+            "name": "Hugh Weibgen",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 22081,
+            "name": "Tim Robinson",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 10182,
+            "name": "Marnus Labuschagne",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 52428,
+            "name": "Bevon Jacobs",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13120,
+            "name": "Max Bryant",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 8509,
+            "name": "Jack Wildermuth",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 9522,
+            "name": "Tom Curran",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 11689,
+            "name": "Xavier Bartlett",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 13143,
+            "name": "Spencer Johnson",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 53776,
+            "name": "Callum Vidler",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 1467390,
+            "name": "Thomas Balkin",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 6635,
+            "name": "Usman Khawaja",
+            "tag": null,
+            "role": "Batter"
+          }
+        ],
+        "team2": [
+          {
+            "id": 10384,
+            "name": "Shai Hope",
+            "tag": "WK",
+            "role": "WK-Batter"
+          },
+          {
+            "id": 15480,
+            "name": "Nathan Ellis",
+            "tag": "C",
+            "role": "Bowler"
+          },
+          {
+            "id": 23361,
+            "name": "Will Prestwidge",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8646,
+            "name": "Beau Webster",
+            "tag": null,
+            "role": "Batting Allrounder"
+          },
+          {
+            "id": 9453,
+            "name": "Ben McDermott",
+            "tag": null,
+            "role": "WK-Batter"
+          },
+          {
+            "id": 12338,
+            "name": "Nikhil Chaudhary",
+            "tag": null,
+            "role": "Bowling Allrounder"
+          },
+          {
+            "id": 13169,
+            "name": "Tim David",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 11049,
+            "name": "Nick Hobson",
+            "tag": null,
+            "role": "Batter"
+          },
+          {
+            "id": 13794,
+            "name": "Rishad Hossain",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 8642,
+            "name": "Adam Zampa",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 9572,
+            "name": "Billy Stanlake",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 1449141,
+            "name": "Marcus Bean",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 36083,
+            "name": "Iain Carlisle",
+            "tag": null,
+            "role": "Bowler"
+          },
+          {
+            "id": 17937,
+            "name": "Tim Ward",
+            "tag": null,
+            "role": "Batter"
+          }
+        ]
+      }
+    },
+    {
       "id": 167567,
       "series": "Big Bash League 2026-27",
       "seriesId": 12731,
@@ -1126,7 +1598,7 @@
       "dayNight": false,
       "battingTeamId": 198,
       "state": "Complete",
-      "stateTitle": "Complete",
+      "stateTitle": "SYS Won",
       "status": "Sydney Sixers won by 1 run",
       "startTime": 1798779600000,
       "endTime": 1798792200000,
@@ -1337,231 +1809,6 @@
             "name": "Fergus O Neill",
             "tag": null,
             "role": "Bowling Allrounder"
-          }
-        ]
-      }
-    },
-    {
-      "id": 167557,
-      "series": "Big Bash League 2026-27",
-      "seriesId": 12731,
-      "matchDesc": "18th Match",
-      "format": "T20",
-      "matchType": "League",
-      "dayNight": false,
-      "battingTeamId": 199,
-      "state": "Complete",
-      "stateTitle": "ADS Won",
-      "status": "Adelaide Strikers won by 64 runs",
-      "startTime": 1798704900000,
-      "endTime": 1798717500000,
-      "venue": {
-        "ground": "Adelaide Oval",
-        "city": "Adelaide"
-      },
-      "team1": {
-        "id": 199,
-        "name": "Adelaide Strikers",
-        "short": "ADS",
-        "imageId": 824977,
-        "logo": "data/logos/824977.png"
-      },
-      "team2": {
-        "id": 196,
-        "name": "Melbourne Stars",
-        "short": "MLS",
-        "imageId": 824987,
-        "logo": "data/logos/824987.png"
-      },
-      "scores": {
-        "team1": [
-          {
-            "id": 1,
-            "runs": 167,
-            "wickets": 5,
-            "overs": 19.6
-          }
-        ],
-        "team2": [
-          {
-            "id": 2,
-            "runs": 103,
-            "wickets": 10,
-            "overs": 17.4
-          }
-        ]
-      },
-      "squads": {
-        "team1": [
-          {
-            "id": 9456,
-            "name": "Matthew Short",
-            "tag": "C",
-            "role": "Batter"
-          },
-          {
-            "id": 10210,
-            "name": "Harry Nielsen",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 6557,
-            "name": "Ben Stokes",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 13472,
-            "name": "Mackenzie Harvey",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 15143,
-            "name": "Liam Scott",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 9976,
-            "name": "Mark Chapman",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 11839,
-            "name": "Jason Sangha",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 1467348,
-            "name": "Jerrssis Wadia",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 23181,
-            "name": "Lachlan Bangs",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 11144,
-            "name": "Nathan McAndrew",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 14561,
-            "name": "Haris Rauf",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 12227,
-            "name": "Lloyd Pope",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 15760,
-            "name": "Mitchell Perry",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 53769,
-            "name": "Tom Straker",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          }
-        ],
-        "team2": [
-          {
-            "id": 1444,
-            "name": "Peter Siddle",
-            "tag": "C",
-            "role": "Bowler"
-          },
-          {
-            "id": 1462870,
-            "name": "Liam Blackford",
-            "tag": "WK",
-            "role": "WK-Batter"
-          },
-          {
-            "id": 23186,
-            "name": "Thomas Fraser Rogers",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 11172,
-            "name": "Finn Allen",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13125,
-            "name": "Macalister Wright",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 8876,
-            "name": "Hilton Cartwright",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 7662,
-            "name": "Glenn Maxwell",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 15758,
-            "name": "Matthew Spoors",
-            "tag": null,
-            "role": "Batter"
-          },
-          {
-            "id": 13548,
-            "name": "Blake Macdonald",
-            "tag": null,
-            "role": "Batting Allrounder"
-          },
-          {
-            "id": 8512,
-            "name": "Jamie Overton",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 8511,
-            "name": "Craig Overton",
-            "tag": null,
-            "role": "Bowling Allrounder"
-          },
-          {
-            "id": 10625,
-            "name": "Liam Hatcher",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 1449041,
-            "name": "Austin Anlezark",
-            "tag": null,
-            "role": "Bowler"
-          },
-          {
-            "id": 32749,
-            "name": "Hamish McKenzie",
-            "tag": null,
-            "role": "Bowler"
           }
         ]
       }
